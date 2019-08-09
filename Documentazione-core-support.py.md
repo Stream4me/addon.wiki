@@ -18,7 +18,7 @@ Utilizza le seguenti variabili:
 * top
 * search
 
-film, tvshow e anime sono creano i corrispettivi menu "di primo livello" (ed i sottomenù,leggi sotto)
+film, tvshow e anime creano i corrispettivi menu "di primo livello" (ed i sottomenù,leggi sotto)
 ![esempio con film e tvshow](https://i.ibb.co/R7wQTFv/film-TVshow.png)
 
 Si tratta di liste, in cui il primo valore è l'url relativo (il dominio è sottinteso quello del canale, se è vuoto è possibile ometterlo) e gli altri tuple che rappresentano i sottomenù, costituite in questo modo:
@@ -30,7 +30,7 @@ Top crea solo menu "di primo livello"
 
 L'utilizzo è identico a quelli di prima, solo che non possiede il primo valore (e non saranno sottomenù ma menu di primo livello).
 
-search è utilizzato quando nel sito c'è un solo campo di ricerca per tutti i tipi di fonti (ricerca unica per film e serie ad esempio), in sua assenza viene automaticamente creato un cerca per ogni menu di primo livello.
+search è utilizzato quando nel sito c'è un solo campo di ricerca per tutti i tipi di fonti (ricerca unica per film e serie ad esempio), in sua assenza viene automaticamente creata una voce "cerca" per ogni menu di primo livello, es: Cerca Film...
 
 Il decoratore si occupera poi di includere le impostazioni per l'autoplay e la configurazione del canale
 
