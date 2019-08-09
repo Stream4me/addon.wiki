@@ -17,13 +17,15 @@ Utilizza le seguenti variabili:
 * anime
 * top
 * search
+
 film, tvshow e anime sono creano i corrispettivi menu "di primo livello" (ed i sottomenù,leggi sotto)
 ![esempio con film e tvshow](https://i.ibb.co/R7wQTFv/film-TVshow.png)
 
 Si tratta di liste, in cui il primo valore è l'url relativo (il dominio è sottinteso quello del canale, se è vuoto è possibile ometterlo) e gli altri tuple che rappresentano i sottomenù, costituite in questo modo:
-# (nome menu, [url, funzione, argomenti])
+(nome menu, [url, funzione, argomenti])
 
 Top crea solo menu "di primo livello"
+
 ![top](https://i.ibb.co/g71rGwG/top.png)
 
 L'utilizzo è identico a quelli di prima, solo che non possiede il primo valore (e non saranno sottomenù ma menu di primo livello).
