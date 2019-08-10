@@ -50,16 +50,19 @@ https://github.com/kodiondemand/addon/projects/2
 
 Trovi diverse colonne, quella che ti interessa è:
 "Review in progress"
-Lì i dev mettono i canali che hanno finito di scrivere e hanno bisogno di essere testati.
-Collegati con il tuo account github , clicca sui 3 puntini del canale che vuoi testare e inserisci la dicitura "Test by e il tuo nome", così gli altri sapranno che quel canale è sotto testing. Quindi se nella colonna trovi un canale con la dicitura "Test by qualcuno" sai che quel canale è sotto Testing.
 
-Il test del canale da parte tua permette di scovare delle "sviste" o degli "errori" sfuggiti a chi ha scritto il canale.
+In schede singole trovi i canali che devono essere testati.
+Nella scheda è indicato il nome del file, con l'estensione, e chi l'ha aggiunto. La dicitura "Test by (qualcuno)" indica che quel canale è in fase di testing, comprensivo di chi lo sta effettuando. Se c'è un canale che non ha la dicitura e vuoi testarlo, collegati con il tuo account github, clicca sui 3 puntini del canale che vuoi testare e inserisci la dicitura "Test by e il tuo nome", così gli altri sapranno che quel canale è sotto testing.
+
+Il test del canale permette di scovare delle "sviste" o degli "errori" sfuggiti a chi ha scritto il canale, e grazie a te possono essere corretti.
 
 Descrizione sommaria del test di un canale.
 
-Il canale di KOD non è altro che un collegamento verso un sito web che contiene dei contenuti. Quello che tu faresti con il browser, KOD lo fa meglio, evitandoti inoltre le aperture di pagine non volute.
 
-Una parte del test del canale è il confronto tra la pagina web del sito e quello che visualizzi nella pagina di KOD Per superare il test le due pagine devono avere gli stessi contenuti.
-Una parte del test riguarda la configurazione del canale, se ha determinate voci nella pagina di configurazione. Queste sono descritte nel documento di test.
-Inoltre il canale è chiamato da KOD in voci dove sono richiamati uno  o più o tutti i canali. Vedi per es. Ricerca globale o Novità.
- 
+Il canale di KOD non è altro che un collegamento verso un sito web che contiene dei contenuti. KOD fa quello che tu fai quando visiti uno di questi siti web, ma con KOD puoi farlo contemporaneamente per tutti quelli che desideri.
+
+I test del canale si dividono per aree in cui il canale è richiamato, se singolarmente o con altri canali, ad esempio la ricerca globale.
+
+La prima parte del test è una verifica sulle voci delle impostazioni del canale, e permette di impostarlo per i test successivi.
+La parte centrale del test è un confronto tra quello che vedi in KOD e quello che vedi sul sito web del canale.
+L'ultima parte è dove il canale viene richiamato assieme a tutti gli altri, vedi "Novità".
