@@ -18,14 +18,23 @@ Nella scheda del canale da testare cercheremo di segnalare sempre il file con es
 
 Il percorso dove trovare i file dei canali cambia a seconda del sistema operativo.
 ( da controllare )
+
 Windows Desktop: %APPDATA%\Kodi\addons\plugin.video.kod\channels
+
 Windows Store: %LOCALAPPDATA%\Packages\XBMCFoundation.Kodi_4n2hpmxwrvr6p\LocalCache\Roaming\Kodi\addons\plugin.video.kod
+
 Linux:$home/ nome_utente/.kodi/addons/plugin.video.kod\channels
+
 mac OS: /Users/user_name/Library/Application Support/Kodi/addons/plugin.video.kod/channels
+
 Android: data | sdcard | storage/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.kod/channels
+
 iOS: /private/var/mobile/Library/Preferences/Kodi/addons/plugin.video.kod/channels
+
 OpenELEC: /storage/.kodi/addons/plugin.video.kod/channels
+
 OSMC: /home/osmc/.kodi/temp/addons/plugin.video.kod/channels
+
 XBian: /home/xbian/.kodi/temp/addons/plugin.video.kod/channels
 
 ![struttura file nel pc](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img//img/struttura-canali-files.png)
