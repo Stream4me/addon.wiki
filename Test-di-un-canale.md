@@ -61,7 +61,7 @@ Descrizione sommaria del test di un canale.
 
 Il canale di KOD non è altro che un collegamento verso un sito web che contiene dei contenuti. KOD fa quello che tu fai quando visiti uno di questi siti web, ma con KOD puoi farlo contemporaneamente per tutti quelli che desideri.
 
-I test del canale si dividono per aree in cui il canale è richiamato, se singolarmente o con altri canali, ad esempio la ricerca globale.
+I test del canale si dividono per aree in cui il canale è richiamato, se singolarmente o con altri canali come ad esempio la ricerca globale.
 
 La prima parte del test è una verifica sulle voci delle impostazioni del canale, e permette di impostarlo per i test successivi.
 La parte centrale del test è un confronto tra quello che vedi in KOD e quello che vedi sul sito web del canale.
