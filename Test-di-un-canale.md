@@ -1,19 +1,20 @@
-Linee Guida per testare i Canali di KOD
+Linee Guida per testare i Canali di KOD, Kodi© On Demand.
 
-Per testare i canali di KOD, non devi essere programmatore, ma devi sapere come essi sono strutturati.
-Se non ti trovi bene nel visualizzare i file nel tuo sistema operativo, devi entrare in profondità nelle cartelle, i percorsi sono indicati successivamente, puoi utilizzare un browser web collegandoti al progetto di KOD!.
+Per testare i canali di KOD, non devi essere programmatore, ma devi sapere come essi sono strutturati e dove sono localizzati i file del canale per consultarli.
+Se non ti trovi bene nel visualizzare i file nel tuo sistema operativo, puoi utilizzare un browser web collegandoti al progetto di KOD.
 
 Struttura dei canali.
 
-I canali visualizzati in KOD si trovano nella cartella "channels" della root di KOD! e sono composti di 2 file: uno per la logica di programmazione l'altro per contenere i dati di configurazione di default. I nomi dei file sono scritti cercando di rispettare il seguente standard:
+I canali visualizzati in KOD si trovano nella cartella "channels" della root di KOD e sono composti di 2 file: uno per il funzionamento l'altro contiene i dati di configurazione di default. I nomi dei file sono scritti cercando di rispettare il seguente standard:
 
     1. idcanale.py
     2. idcanale.json
     
-L'id canale rispecchia, in parte, la voce del canale che visualizzi su KOD! ma non per tutti i canali è così. Infatti il nome del canale che vedi in KOD! è la voce "name" presente nel file .json.
+L'id canale rispecchia, in parte, la voce del canale che visualizzi su KOD ma non per tutti i canali è così. Infatti il nome del canale che vedi in KOD è la voce "name" presente nel file .json.
     
 
 ![Esempio di canale che non rispetta lo standard](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/animeleggendari.png)
+
 Nella scheda del canale da testare cercheremo di segnalare sempre il file con estensione, .py e/o .json, in modo tale che non puoi sbagliare.
 
 Il percorso dove trovare i file dei canali cambia a seconda del sistema operativo.
@@ -37,7 +38,7 @@ OSMC: /home/osmc/.kodi/temp/addons/plugin.video.kod/channels
 
 XBian: /home/xbian/.kodi/temp/addons/plugin.video.kod/channels
 
-![struttura file nel pc](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/struttura-canali-files.png)
+[[https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/struttura-canali-files.png|alt="struttura file nel pc"]]
 
 OPPURE puoi collegarti a questa pagina con il browser ( firefox, ecc ):
 https://github.com/kodiondemand/addon/tree/master/channels
@@ -56,9 +57,9 @@ Il test del canale da parte tua permette di scovare delle "sviste" o degli "erro
 
 Descrizione sommaria del test di un canale.
 
-Il canale di KOD! non è altro che un collegamento verso un sito web che contiene dei contenuti. Quello che tu faresti con il browser, KOD! lo fa meglio, evitandoti inoltre le aperture di pagine non volute.
+Il canale di KOD non è altro che un collegamento verso un sito web che contiene dei contenuti. Quello che tu faresti con il browser, KOD lo fa meglio, evitandoti inoltre le aperture di pagine non volute.
 
-Una parte del test del canale è il confronto tra la pagina web del sito e quello che visualizzi nella pagina di KOD! Per superare il test le due pagine devono avere gli stessi contenuti.
+Una parte del test del canale è il confronto tra la pagina web del sito e quello che visualizzi nella pagina di KOD Per superare il test le due pagine devono avere gli stessi contenuti.
 Una parte del test riguarda la configurazione del canale, se ha determinate voci nella pagina di configurazione. Queste sono descritte nel documento di test.
-Inoltre il canale è chiamato da KOD! in voci dove sono richiamati uno  o più o tutti i canali. Vedi per es. Ricerca globale o Novità.
+Inoltre il canale è chiamato da KOD in voci dove sono richiamati uno  o più o tutti i canali. Vedi per es. Ricerca globale o Novità.
  
