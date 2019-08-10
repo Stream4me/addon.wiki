@@ -20,26 +20,38 @@ Utilizza le seguenti variabili:
 * film
 * tvshow
 * anime
-* top
-* search
-
-film, tvshow e anime creano i corrispettivi menu "di primo livello" (ed i sottomenù,leggi sotto)
+>creano i corrispettivi menu "di primo livello" (ed i sottomenù,leggi sotto)
 ![esempio con film e tvshow](https://i.ibb.co/R7wQTFv/film-TVshow.png)
-
-Si tratta di liste, in cui il primo valore è l'url relativo (il dominio è sottinteso quello del canale, se l'url relativo è vuoto è possibile ometterlo) e gli altri tuple che rappresentano i sottomenù, costituite in questo modo:<br>
+>Si tratta di liste, in cui il primo valore è l'url relativo (il dominio è sottinteso quello del canale, se l'url relativo è vuoto è possibile ometterlo) e gli altri tuple che rappresentano i sottomenù, costituite in questo modo:<br>
 (nome menu, [url, funzione, argomenti])
-
-Top crea solo menu "di primo livello"
-
+```python
+film = [
+      # (nome menu, [url, funzione, argomenti])
+        ('HD', ['', 'menu', 'Film HD Streaming']),
+        ('Generi', ['', 'menu', 'Film per Genere']),
+        ('Anni', ['', 'menu', 'Film per Anno'])
+    ]
+    tvshow = ['/serietv/',
+        ('Per Lettera', ['/serietv/', 'menu', 'Serie-Tv per Lettera']),
+        ('Per Genere', ['/serietv/', 'menu', 'Serie-Tv per Genere']),
+        ('Per anno', ['/serietv/', 'menu', 'Serie-Tv per Anno'])
+    ]
+```
+* top
+>crea solo menu "di primo livello"
 ![top](https://i.ibb.co/g71rGwG/top.png)
-
-L'utilizzo è identico a quelli di prima, solo che non possiede il primo valore (e non saranno sottomenù ma menu di primo livello).
-
-search è utilizzato quando nel sito c'è un solo campo di ricerca per tutti i tipi di fonti (ricerca unica per film e serie ad esempio), in sua assenza viene automaticamente creata una voce "cerca" per ogni menu di primo livello, es: Cerca Film...
+>L'utilizzo è identico, solo che non possiede il primo valore (e non saranno sottomenù ma menu di primo livello).
+```python
+top = [('Novità',['', 'peliculas', 'new', 'tvshow']),
+           ('Aggiornamenti', ['', 'peliculas', 'last', 'tvshow']),
+           ('Popolari', ['', 'peliculas', 'most_view', 'tvshow'])]  
+```
+* search
+>search è utilizzato quando nel sito c'è un solo campo di ricerca per tutti i tipi di fonti (ricerca unica per film e serie ad esempio), in sua assenza viene automaticamente creata una voce "cerca" per ogni menu di primo livello, es: Cerca Film...
 
 Il decoratore si occupera poi di includere le impostazioni per l'autoplay e la configurazione del canale
 
-Esempio:
+Esempio comprensivo di tutti i campi:
 ```python
 @support.menu
 def mainlist(item):
@@ -114,6 +126,21 @@ headers = [['Referer', host]]
 * debug
 >Se messa a True non appena la funzione viene chiamata, si aprirà una pagina di [regex101](https://regex101.com) contenente il codice html scaricato (o i singolo blocchi, se patronBlock è impostato) e la regex contenuta in 'patron'.<br>
 >Creata appositamente per testare le regex senza il bisogno di stamparsi nei log la pagina e copia-incollare tutto
+
+Inoltre è possibile creare degli [hook](https://www.pierov.org/2011/06/10/cosa-sono-gli-hook/) creando funzioni con i seguenti nomi:
+* itemHook(item)
+>Chiamata ogni qualvolta un item sta per essere aggiunto, prende come parametro item e deve ritornare l'item con tutte le modifiche che ritieni neccessarie.
+```python       
+def itemHook(item):
+    item.show = item.episode + item.title
+    return item
+```
+* itemlistHook(itemlist)
+>Chiamata quando tutti gli item (risultati) sono stati aggiunti, nel caso sia necessaria una manipolazione "finale" (rimozione/accorpamento duplicati?).<br>
+>Attualmente non è ancora stata utilizzata quindi non ci sono esempi
+* fullItemlistHook(itemlist)
+>Chiamata poco prima di ritornare l'itemlist a kodi, contiene non solo i risultati dello scraping ma anche gli item "di contorno"("Successivo", "Aggiungi in videoteca" ecc..).<br>
+>Non c'è un vero e proprio motivo per cui è stato aggiunto, ma potrebbe risultare utile per casi molto particolari (ed è quindi meglio partire preparati)
 
 ## hdpass_get_servers
 Scraper per hdpass.online, per intenderci:
