@@ -12,9 +12,9 @@ I canali visualizzati in KOD si trovano nella cartella "channels" della root di 
     
 L'id canale rispecchia, in parte, la voce del canale che visualizzi su KOD! ma non per tutti i canali è così. Infatti il nome del canale che vedi in KOD! è la voce "name" presente nel file .json.
     
-Nella scheda del canale da testare cercheremo di segnalare sempre il file con estensione .py e/o .json, in modo tale che non puoi sbagliare.
-![Esempio di canale che non rispetta lo standard](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/animeleggendari.png)
 
+![Esempio di canale che non rispetta lo standard](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/animeleggendari.png)
+Nella scheda del canale da testare cercheremo di segnalare sempre il file con estensione, .py e/o .json, in modo tale che non puoi sbagliare.
 
 Il percorso dove trovare i file dei canali cambia a seconda del sistema operativo.
 ( da controllare )
@@ -37,11 +37,11 @@ OSMC: /home/osmc/.kodi/temp/addons/plugin.video.kod/channels
 
 XBian: /home/xbian/.kodi/temp/addons/plugin.video.kod/channels
 
-![struttura file nel pc](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img//img/struttura-canali-files.png)
+![struttura file nel pc](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/struttura-canali-files.png)
 
 OPPURE puoi collegarti a questa pagina con il browser ( firefox, ecc ):
 https://github.com/kodiondemand/addon/tree/master/channels
-![struttura file sul web](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img//img/struttura-canali-files.png)
+![struttura file sul web](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/struttura-canali-files.png)
 
 Per testare un canale collegati con il browser alla pagina web:
 https://github.com/kodiondemand/addon/projects/2
