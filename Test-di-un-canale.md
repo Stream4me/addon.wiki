@@ -38,7 +38,7 @@ OSMC: /home/osmc/.kodi/temp/addons/plugin.video.kod/channels
 
 XBian: /home/xbian/.kodi/temp/addons/plugin.video.kod/channels
 
-[[https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/struttura-canali-files.png|alt="struttura file nel pc"]]
+![alt="struttura file nel pc"](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/struttura-canali-files.png)
 
 OPPURE puoi collegarti a questa pagina con il browser ( firefox, ecc ):
 https://github.com/kodiondemand/addon/tree/master/channels
