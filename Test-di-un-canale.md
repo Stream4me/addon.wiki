@@ -41,7 +41,8 @@ XBian: /home/xbian/.kodi/temp/addons/plugin.video.kod/channels
 
 OPPURE puoi collegarti a questa pagina con il browser ( firefox, ecc ):
 https://github.com/kodiondemand/addon/tree/master/channels
-![struttura file sul web](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/struttura-canali-files.png)
+
+![struttura file sul web](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/struttura-canali-web.png)
 
 Per testare un canale collegati con il browser alla pagina web:
 https://github.com/kodiondemand/addon/projects/2
