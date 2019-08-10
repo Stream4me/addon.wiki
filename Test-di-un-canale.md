@@ -64,5 +64,7 @@ Il canale di KOD non è altro che un collegamento verso un sito web che contiene
 I test del canale si dividono per aree in cui il canale è richiamato, se singolarmente o con altri canali come ad esempio la ricerca globale.
 
 La prima parte del test è una verifica sulle voci delle impostazioni del canale, e permette di impostarlo per i test successivi.
+
 La parte centrale del test è un confronto tra quello che vedi in KOD e quello che vedi sul sito web del canale.
+
 L'ultima parte è dove il canale viene richiamato assieme a tutti gli altri, vedi "Novità".
