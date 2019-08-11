@@ -1,0 +1,6 @@
+* [Documentazione support](https://github.com/kodiondemand/addon/wiki/Documentazione-support)
+  * [decoratori](https://github.com/kodiondemand/addon/wiki/decoratori)
+  * [funzioni utili](https://github.com/kodiondemand/addon/wiki/funzioni-utili)
+  * [funzioni di debug](https://github.com/kodiondemand/addon/wiki/funzioni-di-debug)
+* [Test di un canale](https://github.com/kodiondemand/addon/wiki/Test-di-un-canale)
+  * [Template Test Canale](https://github.com/kodiondemand/addon/wiki/Template-per-l'issue-per-il-test-del-Canale)
