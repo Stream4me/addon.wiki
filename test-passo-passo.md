@@ -37,7 +37,7 @@ per seguire i passi del test copia la pagina da Test N.1 fino alla fine.
 
 Torna alla scheda del canale che hai preso in carico. Clicca di nuovo sui 3 puntini e clicca "Convert to issue"
 Dopo "Testing by [il tuo nickname]", incolla il test. Clicca sul pulsante verde "Convert to issue".
-![fig.3](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/opzioni-scheda-canale.png")
+![fig.3](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/opzioni-scheda-canale.png)
 [fig.3]
 
 Raggiungi con il browser questo indirizzo:
