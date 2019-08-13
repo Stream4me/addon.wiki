@@ -26,7 +26,9 @@ Le fasi di lavorazioni dei canali, sono suddivise in colonne. Quella che interes
 I canali sono invece suddivisi in schede(2). Se ci sono delle schede con la dicitura "Testing by 'nickname'" allora quel canale è in fase di testing e se ne sta occupando 'nickname'. La mancanza di tale voce, indica che nessuno ha preso in carico il test per quel canale. Se vuoi farlo tu, devi collegarti al tuo account github se ne hai già uno, altrimenti dovrai creartene uno
 Supponiamo tu abbia già un account ed effettuato l'accesso, cliccando sui 3 puntini della scheda avrai l'opzione "edit note", cliccala e aggiungi la dicitura "testing by e il tuo nickname", indicherai agli altri che tu hai preso in carico quel canale.
 
-Nella scheda del canale è indicato il file, nel caso specifico: seriehd.py. Questo è uno dei 2 file che caratterizzano un canale su KOD!. l'altro file ha lo stesso nome ma cambia di estensione. In questo caso è: seriehd.json.![fig.2](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/scheda-seriehd-testingby.png)
+Nella scheda del canale è indicato il file, nel caso specifico: seriehd.py. Questo è uno dei 2 file che caratterizzano un canale su KOD!. l'altro file ha lo stesso nome ma cambia di estensione. In questo caso è: seriehd.json.
+
+![fig.2](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/scheda-seriehd-testingby.png)
 [fig.2]
 
 ## Prepariamo il piano di lavoro
@@ -37,6 +39,7 @@ per seguire i passi del test copia la pagina da Test N.1 fino alla fine.
 
 Torna alla scheda del canale che hai preso in carico. Clicca di nuovo sui 3 puntini e clicca "Convert to issue"
 Dopo "Testing by [il tuo nickname]", incolla il test. Clicca sul pulsante verde "Convert to issue".
+
 ![fig.3](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/opzioni-scheda-canale.png)
 [fig.3]
 
@@ -48,9 +51,11 @@ questa pagina contiene tutti i canali di KOD!. Scorrila fino a trovare seriehd.p
 
 ![fig.4](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/file-canale.png)
 [fig.4]
+
 Ora apri la pagina relativa a seriehd.json e a seriehd.py.
 
 L'ultima cosa che serve è aprire la pagina del sito, corrispondente a seriehd. Ma a quale indirizzo, url, corrisponde il canale seriehd?? Prima vediamo qual'è l'id corrispondente del canale nel file .json:
+
 ![fig.5](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/file.id-json.png)
 [fig.5]
 Come vedi dalla fig.5 l'id è seriehd.
@@ -60,6 +65,7 @@ Ora apri la pagina:
 https://github.com/kodiondemand/addon/blob/master/channels.json
 
 accanto a seriehd che è l'id del canale troviamo l'url, la parte evidenziata nella figura.
+
 ![fig.6](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/channels.json.png)
 [fig.6]
 
