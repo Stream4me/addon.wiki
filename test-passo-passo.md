@@ -35,19 +35,19 @@ per seguire i passi del test copia la pagina da Test N.1 fino alla fine.
 
 Torna alla scheda del canale che hai preso in carico. Clicca di nuovo sui 3 puntini e clicca "Convert to issue"
 Dopo "Testing by [il tuo nickname]", incolla il test. Clicca sul pulsante verde "Convert to issue".
-
+[fig.4]![fig.4](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/opzioni-scheda-canale.png)
 Raggiungi con il browser questo indirizzo:
 
 https://github.com/kodiondemand/addon/tree/master/channels
 
 questa pagina contiene tutti i canali di KOD!. Scorrila fino a trovare seriehd.py, come noterai tutti i file sono del tipo nome.py e nome.json.
-[fig.3
-![fig.3](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/file-canale.png)
+[fig.5]
+![fig.5](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/file-canale.png)
 
 Ora apri la pagina relativa a seriehd.json e a seriehd.py.
 
-L'ultima cosa che serve è aprire la pagina del sito, corrispondente a seriehd. Ma a quale indirizzo, url, corrisponde il canale seriehd?? Prima vediamo qual'è l'id corrispondente del canale nel file .json:[fig.4]
-![fig.4](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/file.id-json.png) 
+L'ultima cosa che serve è aprire la pagina del sito, corrispondente a seriehd. Ma a quale indirizzo, url, corrisponde il canale seriehd?? Prima vediamo qual'è l'id corrispondente del canale nel file .json:[fig.6]
+![fig.6](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/file.id-json.png) 
 Come vedi dalla figura (3) l'id è seriehd.
 
 Ora apri la pagina:
@@ -55,7 +55,7 @@ Ora apri la pagina:
 https://github.com/kodiondemand/addon/blob/master/channels.json
 
 accanto a seriehd che è l'id del canale troviamo l'url, la parte evidenziata nella figura.
-[fig.5]![fig.5](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/channels.json.png)
+[fig.7]![fig.7](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/channels.json.png)
 
 Ora copia l'url e incollalo in una finestra del browser per aprire il sito. Questo è il sito corrispondente al canale che stai testando.
 
@@ -65,4 +65,4 @@ Riepilogo: del piano di lavoro.
 Pagine web da utilizzare: 1 pagina per seriehd.py, 1 per seriehd.json, e 1 per il sito, 1 pagina dove hai copiato il test e convertito in issue.
 KODI aperto con l'accesso a KOD!
 
-[fig.6]![fig.6](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/piano-di-lavoro.png)
+[fig.8]![fig.8](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/piano-di-lavoro.png)
