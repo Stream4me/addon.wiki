@@ -22,9 +22,9 @@ Le fasi di lavorazioni dei canali, sono suddivise in colonne. Quella che interes
 [fig.1]
 ![fig.1](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/project-canali-numerati.png)
 
-I canali sono invece suddivisi in schede(2). Se ci sono delle schede con la dicitura "Testing by 'nickname'" allora quel canale è in fase di testing e se ne sta occupando 'nickname'. La mancanza di tale voce, indica che nessuno ha preso in carico il test per quel canale. Se vuoi farlo tu, devi collegarti al tuo account github se ne hai già uno, altrimenti dovrai creartene uno.[fig.2]![fig.2](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/scheda-seriehd-testingby.png)
+I canali sono invece suddivisi in schede(2). Se ci sono delle schede con la dicitura "Testing by 'nickname'" allora quel canale è in fase di testing e se ne sta occupando 'nickname'. La mancanza di tale voce, indica che nessuno ha preso in carico il test per quel canale. Se vuoi farlo tu, devi collegarti al tuo account github se ne hai già uno, altrimenti dovrai creartene uno
 Supponiamo tu abbia già un account ed effettuato l'accesso, cliccando sui 3 puntini della scheda avrai l'opzione "edit note", cliccala e aggiungi la dicitura "testing by e il tuo nickname", indicherai agli altri che tu hai preso in carico quel canale.
-
+.[fig.2]![fig.2](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/scheda-seriehd-testingby.png)
 Nella scheda del canale è indicato il file, nel caso specifico: seriehd.py. Questo è uno dei 2 file che caratterizzano un canale su KOD!. l'altro file ha lo stesso nome ma cambia di estensione. In questo caso è: seriehd.json.
 
 ## Prepariamo il piano di lavoro
@@ -35,7 +35,7 @@ per seguire i passi del test copia la pagina da Test N.1 fino alla fine.
 
 Torna alla scheda del canale che hai preso in carico. Clicca di nuovo sui 3 puntini e clicca "Convert to issue"
 Dopo "Testing by [il tuo nickname]", incolla il test. Clicca sul pulsante verde "Convert to issue".
-[fig.4]![fig.4](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/opzioni-scheda-canale.png)
+<img src="https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/opzioni-scheda-canale.png" alt="fig.3" align="top")
 Raggiungi con il browser questo indirizzo:
 
 https://github.com/kodiondemand/addon/tree/master/channels
@@ -66,3 +66,6 @@ Pagine web da utilizzare: 1 pagina per seriehd.py, 1 per seriehd.json, e 1 per i
 KODI aperto con l'accesso a KOD!
 
 [fig.8]![fig.8](https://raw.githubusercontent.com/wiki/kodiondemand/addon/img/piano-di-lavoro.png)
+
+Hai ultimato la prima parte, il piano di lavoro è pronto.
+Segui le parti successive per iniziare a testare il canale.
