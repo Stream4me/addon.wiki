@@ -129,3 +129,22 @@ def itemHook(item):
 * fullItemlistHook(itemlist)
 >Chiamata poco prima di ritornare l'itemlist a kodi, contiene non solo i risultati dello scraping ma anche gli item "di contorno"("Successivo", "Aggiungi in videoteca" ecc..).<br>
 >Non c'è un vero e proprio motivo per cui è stato aggiunto, ma potrebbe risultare utile per casi molto particolari (ed è quindi meglio partire preparati)
+
+* anime
+>Se è True attiva l'autorenumberer (per rinominare gli episodi in modo da poterli aggiungere in videoteca)
+
+* addVideolibrary
+>Attiva/disattiva l'aggiunta in videoteca, True di default
+
+* search
+>Mostra solo i risultati che contengono questa stringa
+* typeActionDict
+* typeContentDict
+
+* pagination
+>Se settato divide il risultato in più pagine, facendo in modo che kod debba caricare solo una parte dei reali risultati
+>Utile se la pagina web mostra tantissimi risultati e il conseguente scraping diventa lento (es: Ultimi 100 film aggiunti)
+```python
+pagination = 30  # 30 risultati per pagina
+pagination = ''  # basta che la variabile sia settata e prende il default, ovvero 20 risultati   
+```
