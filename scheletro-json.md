@@ -1,4 +1,4 @@
-#Scheletro file json
+# Scheletro file json
 
 Il file .json di ogni canale deve avere queste voci.
 
@@ -13,13 +13,28 @@ Il file .json di ogni canale deve avere queste voci.
 	"thumbnail": "",
 	"banner": "",
 	"categories": ["sezione dove apparirà in kod"],
+	"settings": []
 
-se il canale è in testing deve avere:
-active = true
 
-Dopo la voce settings devono esserci queste voci
+ATTENZIONE!!!
+
+se il canale è stato rilasciato per il test deve avere:
+
+
+
+
+	active = true
+
+### Aggiornamento al 5 Settembre 2019
+La parte seguente del test, da oggi è inutile.
+Però alcuni file canali potrebbero contenerla ancora, segnalate nel test che ci sono voci nel "settings" poi penseranno i dev agli opportuni aggiustamenti da fare.
+
+Grazie!
 
 ***
+Dopo la voce settings devono esserci queste voci
+
+
     {
       "id": "include_in_global_search",
       "type": "bool",
