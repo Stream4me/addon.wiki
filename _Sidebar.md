@@ -2,7 +2,3 @@
   * [decoratori](https://github.com/kodiondemand/addon/wiki/decoratori)
   * [funzioni utili](https://github.com/kodiondemand/addon/wiki/funzioni-utili)
   * [funzioni di debug](https://github.com/kodiondemand/addon/wiki/funzioni-di-debug)
-* [Test di un canale](https://github.com/kodiondemand/addon/wiki/Test-di-un-canale)
-  * [Scheletro Json](https://github.com/kodiondemand/addon/wiki/scheletro-json)
-  * [Test Passo Passo](https://github.com/kodiondemand/addon/wiki/test-passo-passo)
-  * [Template Test Canale](https://github.com/kodiondemand/addon/wiki/Template-per-l'issue-per-il-test-del-Canale)
