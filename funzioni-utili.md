@@ -20,6 +20,7 @@ Funzione per scrivere facilmente titoli con formattazioni "standard", in modo ch
 |---|---|
 | string | la stringa formattata con le regole specificate qua sotto |
 | typography='' | se si vuole, si può specificare la formattazione a parte |
+
 <b>Regole</b> <br> -Se contiene 'submenu', sarà formattato come tale
 <br>-Se contiene color 'esadecimale' apparirà del colore specificato,
 senza colore di default sarà quello di kod (0xFF65B3DA) <br>
