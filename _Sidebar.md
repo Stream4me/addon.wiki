@@ -2,3 +2,4 @@
   * [decoratori](https://github.com/kodiondemand/addon/wiki/decoratori)
   * [funzioni utili](https://github.com/kodiondemand/addon/wiki/funzioni-utili)
   * [funzioni di debug](https://github.com/kodiondemand/addon/wiki/funzioni-di-debug)
+* [Test Canale](https://github.com/kodiondemand/addon/wiki/Testare-un-canale)
