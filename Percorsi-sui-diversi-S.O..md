@@ -10,8 +10,6 @@ Operating System 	File/Folder Path
 
 ***
 
- - iOS/ATV2:  	         /private/var/mobile/Library/Preferences/kodi.log
-
  - Linux:  	         $HOME/.kodi/addons/plugin.video.kod/channels
 
  - Raspberry Pi:         /storage/.kodi/addons/plugin.video.kod/channels
@@ -23,5 +21,6 @@ Operating System 	File/Folder Path
 
  - Windows UWP 	         %LOCALAPPDATA%\Packages\XBMCFoundation.Kodi_4n2hpmxwrvr6p\LocalCache\Roaming\Kodi\addons\plugin.video.kod\channels
 
-
+*Sconosciuti*
+ - iOS/ATV2:  	         
 
