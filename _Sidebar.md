@@ -4,3 +4,4 @@
   * [funzioni di debug](https://github.com/kodiondemand/addon/wiki/funzioni-di-debug)
 * Come Fare
   * [Test Canale](https://github.com/kodiondemand/addon/wiki/Testare-un-canale)
+  * [KOD percorsi](https://github.com/kodiondemand/addon/wiki/Percorsi-sui-diversi-S.O.)
