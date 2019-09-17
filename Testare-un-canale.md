@@ -13,7 +13,7 @@ Se l'icona è un rettangolino, quel canale è 'libero' per essere testato.
 
 - Ora su "convert to issue", si apre una finestra.
 
-- Copia il template per il test, [Template Test dei canali](https://github.com/greko17/addon/wiki/Prova3:-Test-canale---Da-revisionare), e incollalo nella finestra.
+- Copia il [Template Test dei canali](https://github.com/greko17/addon/wiki/Prova3:-Test-canale---Da-revisionare), e incollalo nella finestra.
 
 - Clicca sul bottone verde "Convert to issue"
 
