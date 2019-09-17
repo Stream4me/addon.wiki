@@ -1,21 +1,23 @@
-Se vuoi entrare nel team dei beta-tester dei canali contattaci sul numero verde **899.1769.6917**********
+Se vuoi entrare nel team dei beta-tester dei canali contattaci...
 
 Vai su [Projects -> Scrittura Canali](https://github.com/kodiondemand/addon/projects/2)
 
-*SE hai impostato dei componenti aggiuntivi sul browser: Disattivali.*
+**SE hai impostato dei componenti aggiuntivi sul browser: Disattivali.**
 Li riattivi alla fine del test!
 
-Controlla la colonna "Canali da Testare", i canali sono suddivisi in schede, e contengono delle informazioni:
+Controlla la colonna "Canali da Testare", i canali sono suddivisi in schede, e contengono delle informazioni*:
 
 Se l'icona è un rettangolino, quel canale è 'libero' per essere testato.
 
-Clicca sui '...' in alto a destra, della scheda, poi su "convert to issue"
-Copia da questa pagina(c'è da inserire il link), il template per il test, nell'area "BODY" della nuova finestra.
-Clicca sul bottone verde "Convert to issue"
+- Clicca sui '...' in alto a destra, della scheda.
 
-Il rettangolino è stato sostituito, appare ora un'icona circolare verde con ! dentro. Sta a significare che quel canale sarà testato da te. In basso apparirà anche la dicitura "#(un numero ) opened by iltuonick"
+- Ora su "convert to issue", si apre una finestra.
 
-Ora clicca sul titolo in blu, nella scheda, sulla destra si aprirà una finestra.
+- Copia il template per il test, [Template Test dei canali](https://github.com/greko17/addon/wiki/Prova3:-Test-canale---Da-revisionare), e incollalo nella finestra.
+
+- Clicca sul bottone verde "Convert to issue"
+
+Il titolo è diventato blu, cliccalo e sulla destra si aprirà una finestra.
 Clicca su:
  - Assignees e clicca sul tuo nome.
  - Clicca su Labels -> Test Canale.
@@ -23,7 +25,8 @@ Clicca su:
 
 Sei nella pagina per fare il test!
 
-### Descrizione delle Info nella Scheda Canale
+
+### *Descrizione delle Info nella Scheda Canale
 Partendo da sinistra verso destra, e, dall'alto verso il basso abbiamo:
 
 - Icona:
