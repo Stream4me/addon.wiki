@@ -32,29 +32,16 @@ Per aprirli non servono programmi particolari un semplice editor di testo è suf
 
 Occorrente: file .json
 
-**1. Indica le voci presenti in languages:**
+**1. Indica la coerenza delle voci presenti in "language" con i contenuti presenti sul sito:**
+valori: ita, vosi (sub-ita)
 
-- [ ] ita
-- [ ] vos
-- [ ] nessuna
-- [ ] voce/i errata/e
+- [ ] coerenti
+- [ ] non coerenti
 
-**2. Verifica che "active" sia true:**
-
-- [ ] true
-- [ ] false
-
-Se il campo è "false", dopo aver compilato la risposta, salva il test e **NON** proseguire.
-**TEST FALLITO**
-
-**3. Sito per tutti o per adulti**
-Verifica campo "adult", se true è un sito con contenuti per adulti.
-
-- [ ] true
-- [ ] false
+Se non sono coerenti il test è FALLITO, continua comunque a revisionare il resto
 
 **4. Icone del canale**
-Controlla sia presente qualcosa, tra le " " di thumbnail e banner
+Controlla sia presente qualcosa, tra le " " di thumbnail e banner, e che le immagini appaiano su KoD
 
 **in thumbnail:**
 - [ ] Presente 
@@ -64,11 +51,13 @@ Controlla sia presente qualcosa, tra le " " di thumbnail e banner
 - [ ] Presente 
 - [ ] Assente
 
-**5. Verifica la "CORRETTEZZA" delle voci in "categories":**
+**5. Verifica la coerenza delle voci presenti in "categories" con i contenuti presenti sul sito:**
 
 Riepilogo voci:
 
 	movie, tvshow, anime, documentary, vos, adult
+
+(se il sito contiene film e serie, devono esserci sia movie che tvshow, se contiene solo film, solo movie)
 
 - [ ] Corrette
 - [ ] 1 o più Errata/e
@@ -95,16 +84,15 @@ Cerca un titolo a caso in KOD e lo stesso titolo sul sito. Confronta i risultati
 **Sezione FILM
 
 **TestN.3: Pagina dei Titoli
-*Test da effettuare mentre sei dentro un menu del canale*.
-( Questa Parte andrebbe Kopiata per ogni menu del Kanale, magari si è sbajato il contentType (?). Verifikiamo solo su una pagina???)
-Voci nel menu contestuale di KOD. Posizionati su di un titolo e controlla se hai le seguenti voci, nel menu contestuale:
+*Test da effettuare mentre sei dentro un menu del canale (film, serietv, in corso ecc..)*.
+Voci nel menu contestuale di KOD. Posizionati su di un titolo e controlla se hai le seguenti voci, nel menu contestuale (tasto c o tenendo enter premuto):
 
 1. Aggiungi Film in videoteca
 
 - [ ] Si
 - [ ] No
 
-2. Scarica Film
+2. Scarica Film (devi avere il download abilitato)
 
 - [ ] Si
 - [ ] No
@@ -113,14 +101,14 @@ Voci nel menu contestuale di KOD. Posizionati su di un titolo e controlla se hai
 
 **Fondo pagina dei titoli
 
-3. Paginazione, controlla cia sia la voce "Successivo"
+3. Paginazione, controlla cia sia la voce "Successivo" (se non c'è controlla sul sito se è presente)
 
 - [ ] Sì
 - [ ] NO
 
 **Dentro un titolo
 
-4. Entra nella pagina del titolo e verifica ci sia almeno 1 server(?):
+4. Entra nella pagina del titolo e verifica ci sia almeno 1 server:
 
 - [ ] Si
 - [ ] No
@@ -138,12 +126,12 @@ Per ogni titolo verifica ci siano le voci nel menu contestuale.
 - [ ] Si
 - [ ] No
 
-2. Scarica Stagione
+2. Scarica Stagione (devi avere il download abilitato)
 
 - [ ] Si
 - [ ] No
 
-3. Scarica Serie
+3. Scarica Serie (devi avere il download abilitato)
 
 - [ ] Si
 - [ ] No
