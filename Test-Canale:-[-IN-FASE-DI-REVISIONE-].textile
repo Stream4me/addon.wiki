@@ -26,7 +26,6 @@ I file relativi al canale li trovi:
 "Apre la pagina dei Canali":https://github.com/kodiondemand/addon/tree/master/channels
 - su device nella corrispettiva cartella, .kodi/addons/channels:
 Per aprirli non servono programmi particolari un semplice editor di testo è sufficiente.
-**- (TODO) CREARE PAGINA CON INDICAZIONI???**
 
 **Test N.1**: Controllo del file .json
 
@@ -207,26 +206,20 @@ Occorrente: Browser, KOD! e il file canale.py ( da browser o da file )
 Avviso:
 - Sul Browser disattiva eventuali componenti aggiuntivi che bloccano i JS (javascript), li riattivi alla fine del test.
 
-Poichè effettui il Test su ogni pagina, il codice del test viene riportato una sola volta.
-Devi copiarlo e compilarlo SOLO per ogni pagina che presenta ERRORI.
-Si consiglia per ogni menu del canale di arrivare almeno fino alla 5° pagina. O perlomeno non fermarti alla 1°.
-Non vogliamo tu le controlli tutte.
+Entra in ogni menu e controlla che i risultati siano gli stessi che trovi sul sito, comprese le varie info (ita/sub-ita, qualità ecc..), inoltre entra, se ci sono, nei menu dei generi - anni - lettera, verifica che cliccando su una voce si visualizzino i titoli.
 
-  *Inizio Copia*
+*Copia questa sezione per ogni voce che presenta problemi:*
+
 - [ ] Voce menu ( del canale dove riscontri errori)
 
 Titoli non corrispondenti:
 
 - [ ] Il totale dei Titoli è diverso da quello del sito. Alcuni Titoli non compaiono.
-(Nota: Per i primi test direi di far contattare i DEV, anche nell'ISSUE per questo problema per verificare che non ci sia pagination nel codice. Comunque di indicare questa cosa nel caso ci sia e in quale menù capita! )
 - [ ] Appaiono titoli per pagine informative o link a siti esterni. Es: Avviso agli utenti.
 - [ ] La lingua, del titolo, è diversa da quella riportata dal sito
 - [ ] Non è indicato in 1 o più titoli che sono SUB-ITA
 - [ ] Cliccando su "Successivo" non si visualizzano titoli
-
-(- [ ] Non è indicata la qualità: Hd-DVD/rip e altri, nonostante sul sito siano presenti.) lascio o tolgo?
-
-Entra, se ci sono, nei menu dei generi - anni - lettera, verifica che cliccando su una voce si visualizzino i titoli:
+- [ ] Non è indicata la qualità: Hd-DVD/rip e altri, nonostante sul sito siano presenti
 
 - [ ] NO
 
@@ -237,14 +230,12 @@ Entra, se ci sono, nei menu dei generi - anni - lettera, verifica che cliccando 
 Test.N8: Ricerca Globale
 
 Per questo test ti consiglio di inserire come UNICO sito quello che stai testando, come canale incluso in: Ricerca Globale -> scegli i canali da includere
-Poichè effettui il Test su titoli diversi, il codice del test viene riportato una sola volta.
-Devi copiarlo per ogni titolo che testi e presenta ERRORI.
 Il test è già compilato con le spunte, dato che devi copiarlo solo in caso di errori. Togli la spunta dove funziona.
 Si consiglia di cercare almeno a fino 5 titoli. O perlomeno non fermarti al 1°.
 
 Cerca 5 FILM a tuo piacimento, se il titolo non esce controlla, confronta i risultati sul sito...:
 
-  *Inizio Copia FILM *
+  *Copia questa sezione per ogni voce che presenta problemi *
 
 controlla ci siano queste voci se titolo è un FILM:
 
@@ -252,18 +243,11 @@ controlla ci siano queste voci se titolo è un FILM:
 - [x] Aggiungi in videoteca
 - [x] Scarica Film
 
-Per un film a tua scelta prova il download e indica l'esito:
-
-- [ ] inserisci il titolo cercato che da problemi
-
-
-COPIA L'ERRORE DEL LOG QUI
-
-  *Fine Copia FILM *
+  *Fine Copia *
 
 controlla ci siano queste voci se titolo è una SERIE/ANIME:  
   
-  *Inizio Copia SERIE/ANIME *
+  *Copia questa sezione per ogni voce che presenta problemi *
 
 controlla ci siano queste voci se titolo è un FILM:
 
@@ -272,14 +256,9 @@ controlla ci siano queste voci se titolo è un FILM:
 - [x] Scarica Serie
 - [x] Scarica Stagione
 
-Per una SERIE e per un ANIME a tua scelta prova il download e indica l'esito:
-
 - [ ] inserisci il titolo cercato che da problemi
 
-
-COPIA L'ERRORE DEL LOG QUI
-
-  *Fine Copia SERIE/ANIME *
+  *Fine Copia *
   
   
 Se il canale ha la parte Novità.
@@ -298,4 +277,4 @@ Se non hai riscontrato problemi, vai in PROJECT e sposta la scheda nella colonna
 altrimenti nella colonna 
  TEST NON SUPERATO!
 
-Grazie mille da tutti.
+Grazie mille da parte di tutto il team KoD!
