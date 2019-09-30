@@ -5,7 +5,7 @@ Copia-incolla nell'ISSUE aperto da PROJECT.
 Specifica, dove possibile, il tipo di problema che incontri, anche se non è presente alcuna voce per indicarlo.
 Se hai suggerimenti/consigli/dubbi sui test...Proponili e/o chiedi!
 
-**Quando finisci il test, torna in PROJECT e sposta la scheda del canale testato, nella corrispettiva COLONNA: test non superato o test superato. ( Nota per i DEV, così poi si deve controllare Project per verificare o facciamo anche scrivere una risposta all'ISSUE da chi ha fatto il test, così arriva la notifica?  SENNò come sappiamo ke l'ha finito?)
+**Quando finisci il test, torna in PROJECT e sposta la scheda del canale testato, nella corrispettiva COLONNA: test non superato o test superato.
 In caso contrario verrà valutato come da terminare!** 
 
 **Avvertenze:**
