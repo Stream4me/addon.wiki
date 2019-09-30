@@ -159,23 +159,23 @@ Cerca un titolo a caso in KOD e lo stesso titolo sul sito. Confronta i risultati
 
 Test da effettuare mentre sei nella pagina dei titoli. Per ogni titolo verifica ci siano le voci nel menu contestuale.
 
-1. Aggiungi Serie in videoteca
+1. Rinumerazione (se gli episodi non appaiono nella forma 1x01)
 
 - [ ] Si
 - [ ] No
 
-2. Aggiungi 2-3 titoli in videoteca.
+2. Aggiungi Serie in videoteca
+
+- [ ] Si
+- [ ] No
+
+3. Aggiungi 2-3 titoli in videoteca.
 - [ ] Aggiunti correttamente
 - [Indica eventuali problemi] (copia-incolla per tutti i titoli con cui hai avuto il problema)
 
 - COPIA qui l'ERRORE dal LOG
 
-3. Scarica Serie
-
-- [ ] Si
-- [ ] No
-
-4. Rinumerazione
+4. Scarica Serie
 
 - [ ] Si
 - [ ] No
