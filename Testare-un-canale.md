@@ -1,11 +1,20 @@
-Se vuoi entrare nel team dei beta-tester dei canali contattaci...
+Benvenuto nella guida per testare i canali e grazie per il tempo che ci
+dedichi!
+
+Prima di tutto leggi le istruzioni e cerca di capire bene in che cosa
+consistono.<br> Quando sei pronto, fai richiesta per entrare nel team
+dei beta-tester, ovvero contattaci su github o sul
+[gruppo telegram](https://t.me/kodiondemand).
+
+### Istruzioni
 
 Vai su [Projects -> Scrittura Canali](https://github.com/kodiondemand/addon/projects/2)
 
 **SE hai impostato dei componenti aggiuntivi sul browser: Disattivali.**
 Li riattivi alla fine del test!
 
-Controlla la colonna "Canali da Testare", i canali sono suddivisi in schede, e contengono delle informazioni*:
+Controlla la colonna "Canali da Testare", i canali sono suddivisi in
+schede, e contengono delle informazioni:
 
 Se l'icona è un rettangolino, quel canale è 'libero' per essere testato.
 
@@ -26,7 +35,7 @@ Clicca su:
 Sei nella pagina per fare il test!
 
 
-### *Descrizione delle Info nella Scheda Canale
+### Descrizione delle Info nella Scheda Canale
 Partendo da sinistra verso destra, e, dall'alto verso il basso abbiamo:
 
 - Icona:
