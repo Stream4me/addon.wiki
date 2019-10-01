@@ -208,7 +208,7 @@ Avviso:
 
 Entra in ogni menu e controlla che i risultati siano gli stessi che trovi sul sito, comprese le varie info (ita/sub-ita, qualità ecc..), inoltre entra, se ci sono, nei menu dei generi - anni - lettera, verifica che cliccando su una voce si visualizzino i titoli.
 
-*Copia questa sezione per ogni voce che presenta problemi:*
+  *Copia questa sezione per ogni voce che presenta problemi:*
 
 - [ ] Voce menu ( del canale dove riscontri errori)
 
@@ -235,7 +235,7 @@ Si consiglia di cercare almeno a fino 5 titoli. O perlomeno non fermarti al 1°.
 
 Cerca 5 FILM a tuo piacimento, se il titolo non esce controlla, confronta i risultati sul sito...:
 
-  *Copia questa sezione per ogni voce che presenta problemi *
+ *Copia questa sezione per ogni voce che presenta problemi*
 
 controlla ci siano queste voci se titolo è un FILM:
 
@@ -243,11 +243,11 @@ controlla ci siano queste voci se titolo è un FILM:
 - [x] Aggiungi in videoteca
 - [x] Scarica Film
 
-  *Fine Copia *
+  *Fine Copia*
 
 controlla ci siano queste voci se titolo è una SERIE/ANIME:  
   
-  *Copia questa sezione per ogni voce che presenta problemi *
+  *Copia questa sezione per ogni voce che presenta problemi*
 
 controlla ci siano queste voci se titolo è un FILM:
 
@@ -258,7 +258,7 @@ controlla ci siano queste voci se titolo è un FILM:
 
 - [ ] inserisci il titolo cercato che da problemi
 
-  *Fine Copia *
+  *Fine Copia*
   
   
 Se il canale ha la parte Novità.
