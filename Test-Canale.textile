@@ -11,6 +11,7 @@ In caso contrario verrà valutato come da terminare!**
 **Avvertenze:**
 
 Per il test dei canali al momento DEVI utilizzare la versione **MASTER** di KOD!
+**ABILITA IL DEBUG PER I LOG**
 
 Quando fai il test puoi spuntare i quadratini con il mouse.
 *MA*
