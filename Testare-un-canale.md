@@ -22,4 +22,7 @@ A sinistra del nome ci sono delle icone che indicano:
 4) Scrivi come titolo dell'issue, il nome del canale, da te scelto, per intero: nome.py
 5) Clicca in fondo il **bottone VERDE "Submit new issue"**
 6) Leggi **attentamente** le istruzioni e inizia a compilare il test!
-7) Quando hai finito tutto clicca su "Submit new issue"
+7) Quando hai finito:
+*           a) se hai aggiunto commenti nella finestra successiva a quella del TEST, clicca su "Comment".
+*           b) altrimenti puoi uscire dal browser senza fare nulla.
+Le modifiche effettuate nel test vengono salvate in tempo reale.
