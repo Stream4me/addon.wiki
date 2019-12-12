@@ -4,4 +4,4 @@
   * [funzioni di debug](https://github.com/kodiondemand/addon/wiki/funzioni-di-debug)
 
 * [Testare i Canali](https://github.com/kodiondemand/addon/wiki/Testare-un-canale)
-  
+* [Installazione e aggiornamenti](https://github.com/kodiondemand/addon/wiki/aggiornamenti)
