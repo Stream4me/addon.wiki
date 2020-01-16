@@ -10,7 +10,7 @@ Inoltre, lato utente, kodi cerca gli aggiornamenti ogni tanto (spesso si devono 
 scarica l'intero addon di nuovo anche se è stata modificata una sola linea.
 
 L'updater "ad hoc" di kod invece, non necessita di nessun effort aggiuntivo (a parte per le Major release), basta pushare su github ed hai già fatto un aggiornamento.<br>
-Gli aggiornamenti vengono cercati ad ogni avvio di kodi, viene scaricato solo il minimo indispensabile (le singole modifiche ai singoli file) e viene mostrato un messaggio con il changelog (il nome del commit).
+Gli aggiornamenti vengono cercati ad ogni avvio di kodi (e periodicamente, ogni volta che si utilizza ed è passata più di un ora dall'ultimo check), viene scaricato solo il minimo indispensabile (le singole modifiche ai singoli file) e viene mostrato un messaggio con il changelog (il nome del commit).
 
 ## Funzionamento in sintesi:
 All'avvio di kodi l'updater chiama le api di GitHub per vedere qual'è l'ultimo commit e quindi se è necessario aggiornare:
@@ -41,5 +41,4 @@ In tal caso, siccome non saprà a che commit si trova, cercherà di capirlo calc
 
 ## Dev mode
 Lato sviluppo, è necessario che l'updater sia disattivato, per evitare di interferirsi a vicenda.
-Pertanto, se esiste una cartella .git (si presume che gli sviluppatori lavorino direttamente con git), si abiliterà la Dev mode, che, tra le altre cose, 
-disabilita l'updater.
+Pertanto, la [dev mode](https://github.com/kodiondemand/addon/wiki/dev-mode) disabilita l'updater.

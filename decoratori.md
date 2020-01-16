@@ -115,6 +115,38 @@ headers = [['Referer', host]]
 >Se messa a True non appena la funzione viene chiamata, si aprirà una pagina di [regex101](https://regex101.com) contenente il codice html scaricato (o i singolo blocchi, se patronBlock è impostato) e la regex contenuta in 'patron'.<br>
 >Creata appositamente per testare le regex senza il bisogno di stamparsi nei log la pagina e copia-incollare tutto
 
+* debugBlock
+>Uguale a debug ma per l'attributo patronBlock
+
+* anime
+>Se è True attiva l'autorenumberer (per rinominare gli episodi in modo da poterli aggiungere in videoteca)
+
+* addVideolibrary
+>Attiva/disattiva l'aggiunta in videoteca, True di default
+
+* search
+>Mostra solo i risultati che contengono questa stringa
+* typeActionDict
+>Permette di associare ai valori trovati con il gruppo 'type' (nella regex), una action (funzione da chiamare)
+```python
+# il sito mostra film e serie tutte insieme, ma possiede un parametro che indica di che cosa si tratta
+# patron lo estrae (gruppo 'type') e in base al tipo di contenuto viene utilizzata la funzione apposita
+typeActionDict={'findvideos': ['movies'], 'episodios': ['tvshows']}
+```
+* typeContentDict
+>Simile a typeActionDict, ma per il contentType (film, serie ecc..), se film e serie sono insieme indichiamo a kod quale valore significa film e quale serietv.<br>
+>(support si comporta in maniera diversa a seconda del tipo di contenuto)
+```python
+typeContentDict={'film': ['movies'], 'serie': ['tvshows']}
+```
+* pagination
+>Se settato divide il risultato in più pagine, facendo in modo che kod debba caricare solo una parte dei reali risultati
+>Utile se la pagina web mostra tantissimi risultati e il conseguente scraping diventa lento (es: Ultimi 100 film aggiunti)
+```python
+pagination = 30  # 30 risultati per pagina
+pagination = ''  # basta che la variabile sia settata e prende il default, ovvero 20 risultati   
+```
+
 Inoltre è possibile creare degli [hook](https://www.pierov.org/2011/06/10/cosa-sono-gli-hook/) creando funzioni con i seguenti nomi:
 * itemHook(item)
 >Chiamata ogni qualvolta un item sta per essere aggiunto, prende come parametro item e deve ritornare l'item con tutte le modifiche che ritieni neccessarie.
@@ -129,22 +161,3 @@ def itemHook(item):
 * fullItemlistHook(itemlist)
 >Chiamata poco prima di ritornare l'itemlist a kodi, contiene non solo i risultati dello scraping ma anche gli item "di contorno"("Successivo", "Aggiungi in videoteca" ecc..).<br>
 >Non c'è un vero e proprio motivo per cui è stato aggiunto, ma potrebbe risultare utile per casi molto particolari (ed è quindi meglio partire preparati)
-
-* anime
->Se è True attiva l'autorenumberer (per rinominare gli episodi in modo da poterli aggiungere in videoteca)
-
-* addVideolibrary
->Attiva/disattiva l'aggiunta in videoteca, True di default
-
-* search
->Mostra solo i risultati che contengono questa stringa
-* typeActionDict
-* typeContentDict
-
-* pagination
->Se settato divide il risultato in più pagine, facendo in modo che kod debba caricare solo una parte dei reali risultati
->Utile se la pagina web mostra tantissimi risultati e il conseguente scraping diventa lento (es: Ultimi 100 film aggiunti)
-```python
-pagination = 30  # 30 risultati per pagina
-pagination = ''  # basta che la variabile sia settata e prende il default, ovvero 20 risultati   
-```
