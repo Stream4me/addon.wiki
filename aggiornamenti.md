@@ -6,7 +6,7 @@ Modifiche che sarebbe meglio finissero il più velocemente possibile sui disposi
 Utilizzare un repository kodi, come fanno tutti gli addon, implica 
 alcune operazioni "noiose" ogni qualvolta si vuole mandare un update.
 Script come [repo_prep](https://forum.kodi.tv/showthread.php?tid=129401) aiutano, ma si tratta comunque di un operazione in più.<br>
-Inoltre, lato utente, kodi cerca gli aggiornamenti ogni tanto (spesso si devono forzare se si vuole averli dubito) e 
+Inoltre, lato utente, kodi cerca gli aggiornamenti ogni tanto (spesso si devono forzare se si vuole averli subito) e 
 scarica l'intero addon di nuovo anche se è stata modificata una sola linea.
 
 L'updater "ad hoc" di kod invece, non necessita di nessun effort aggiuntivo (a parte per le Major release), basta pushare su github ed hai già fatto un aggiornamento.<br>

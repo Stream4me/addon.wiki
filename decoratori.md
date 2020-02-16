@@ -2,6 +2,19 @@
 * [menu](#menu)
 * [scrape](#scrape)
 
+Per degli esempi vedere gli altri canali (la maggior parte li usano), o anche il [canale di esempio](https://github.com/kodiondemand/addon/wiki/canale-di-esempio) <br>
+
+NB: i decoratori si usano in questo modo
+```python
+@decoratore
+def funzione(parametri):
+    ....
+```
+Per questi in particolare ricordatevi di mettere sempre
+```python
+return locals()
+```
+alla fine, in quanto il decoratore chiamerà la funzione stessa, si farà ritornare i parametri e agirà di conseguenza.
 ## menu
 Decoratore per la creazione dei menu (incluse le thumbnail), da utilizzare per la funzione mainlist.
 Utilizza le seguenti variabili:
@@ -125,7 +138,13 @@ headers = [['Referer', host]]
 >Attiva/disattiva l'aggiunta in videoteca, True di default
 
 * search
->Mostra solo i risultati che contengono questa stringa
+>Mostra solo i risultati che contengono questa stringa (cerca nel titolo)
+```python
+@support.scrape
+def search(item, texto):
+    search = texto
+    ....
+```
 * typeActionDict
 >Permette di associare ai valori trovati con il gruppo 'type' (nella regex), una action (funzione da chiamare)
 ```python
@@ -156,8 +175,19 @@ def itemHook(item):
     return item
 ```
 * itemlistHook(itemlist)
->Chiamata quando tutti gli item (risultati) sono stati aggiunti, nel caso sia necessaria una manipolazione "finale" (rimozione/accorpamento duplicati?).<br>
->Attualmente non è ancora stata utilizzata quindi non ci sono esempi
+>Chiamata quando tutti gli item (risultati) sono stati aggiunti, nel caso sia necessaria una manipolazione "finale", ad esempio rimozione/accorpamento duplicati, o, nel caso qui sotto, ordinamento.<br>
+```python
+def itemlistHook(itemlist):
+    itemlist.sort(key=lambda item: item.title)
+    return itemlist
+```
 * fullItemlistHook(itemlist)
 >Chiamata poco prima di ritornare l'itemlist a kodi, contiene non solo i risultati dello scraping ma anche gli item "di contorno"("Successivo", "Aggiungi in videoteca" ecc..).<br>
->Non c'è un vero e proprio motivo per cui è stato aggiunto, ma potrebbe risultare utile per casi molto particolari (ed è quindi meglio partire preparati)
+>Può essere utili in alcuni casi, ad esempio per modificare parametri degli item "speciali" sopracitati
+```python
+# modifico l'url della pagina successiva (itemlist[-1], dato che "pagina successiva" è sempre l'ultimo item)
+def fullItemlistHook(itemlist):
+    msgId = int(itemlist[-1].url.split('/')[-1])
+    itemlist[-1].url = host + '?before=' + str(msgId) + '&after=' + str(msgId-20)
+    return itemlist
+```
