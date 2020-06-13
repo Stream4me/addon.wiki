@@ -1,6 +1,25 @@
 # Lista funzioni utili
+* [server](#server)
 * [hdpass_get_servers](#hdpass_get_servers)
+* [typo](#typo)
 
+## server
+Da utilizzare per creare listati di server "standard"
+
+| Parametro  | Descrizione |
+|---|---|
+| item | l'item chiamante |
+| data='' | stringa in cui cercare i server |
+| itemlist=[] | lista dei server trovati, se il parametro server non è compilato, verrà riconosciuto dall'url |
+| headers='' | se verrà scaricata la pagina, puoi passare degli header custom |
+| AutoPlay=True | autoplay abilitato |
+| CheckLinks=True | checklink abilitato |
+| Download=True | download abilitato |
+| patronTag=None | se la pagina mostra un tag qualitativo (MB.BDRIP ad esempio), inserire una regex che lo cattura. Verrà mostrato a video con una descrizione. |
+| Videolibrary=True | videoteca abilitata |
+
+E' possibile utilizzare sia data che itemlist, i risultati di entrambi verranno uniti. In loro assenza, verrà scaricata la pagina e verranno cercati tutti i server.<br>
+In caso di link corti, i provider supportati verranno rilevati e verrà tentato un unshorten automatico alla ricerca di possibili server.
 
 ## hdpass_get_servers
 Scraper per hdpass.online, per intenderci:
