@@ -1,10 +1,6 @@
 # Cos'é KoD?
 
-Beh immagina di dover andare in un posto (magari al cinema..) e dover prendere un normale taxy, lungo il tragitto incontrerai semafori, incroci, pedoni ecc..
-
-Immagina invece di usare non un normale taxy ma una DeLorean come questa :
-
-![DELOREAN](https://telegra.ph/file/dbb9b6e924c0466275872.jpg)
+Kodi on Demand non è altro che un browser che cerca all'interno dei vari siti di streamin, ma ti evita la rogna ed il distrubo di tutti i pop-up e pubblicità invasive!
 
 ## MENU PRINCIPALE
 
