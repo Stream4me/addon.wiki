@@ -11,7 +11,7 @@
 
 * [Guida alle funzioni di Kod](https://github.com/kodiondemand/addon/wiki/Guida-alle-funzioni-di-Kod)
   * [Videoteca](https://github.com/kodiondemand/addon/wiki/Videoteca)
-[Ricerca Globale](Ricerca-Globale)
-[Canali Community](https://github.com/kodiondemand/addon/wiki/Canali-Community)
-[Download](https://github.com/kodiondemand/addon/wiki/Download)
-[Apri nel browser](Apri-nel-Browser)
+  * [Ricerca Globale](Ricerca-Globale)
+  * [Canali Community](https://github.com/kodiondemand/addon/wiki/Canali-Community)
+  * [Download](https://github.com/kodiondemand/addon/wiki/Download)
+  * [Apri nel browser](Apri-nel-Browser)
