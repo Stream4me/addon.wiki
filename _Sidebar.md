@@ -8,3 +8,6 @@
   
 * [Installazione e aggiornamenti](https://github.com/kodiondemand/addon/wiki/aggiornamenti)
 * [Guida canali community](https://telegra.ph/Guida-Community-Channel-KoD-07-06)
+
+* [Guida alle funzioni di Kod](https://github.com/kodiondemand/addon/wiki/Guida-alle-funzioni-di-Kod)
+  * [Videoteca](https://github.com/kodiondemand/addon/wiki/Videoteca)
