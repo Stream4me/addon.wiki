@@ -11,4 +11,4 @@ _Menu contestuale_
 _Aggiungi in libreria sezione film_
 
 ![Serie TV](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/videoteca%20serieTV.jpg)
-_Aggiungi in liberira Serie TV_
+_Aggiungi in liberira sezione Serie TV_
