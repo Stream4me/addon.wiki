@@ -22,7 +22,7 @@ Come vedete dalla immagine qui sopra , con il primo comando attivo (di default "
 ![Schermata opzioni avanzate](https://telegra.ph/file/dd51e2552d3bbb85b2ceb.jpg)
 _Schermata opzioni avanzate_
 
-**: qui trovi tutte le impostazioni tecniche del download 
+**OPZIONI AVANZATE**: qui trovi tutte le impostazioni tecniche del download 
 
 
 _Schermata sezione download_
