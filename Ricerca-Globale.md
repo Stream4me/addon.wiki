@@ -12,7 +12,7 @@ _Schermata canali inclusi nella ricerca_
 
 questi settaggi ti fanno partire segnando come attivi per la ricerca solo i canali che hanno documentari (ad esempio), poi ti si aprirà il solito menù e puoi aggiungere o togliere canali che desideri, ma anche lasciando tutto com'è troverai qualche film di sicuro dato che molti canali oltre ai documenti hanno anche film e serie. Serve per avere una base di partenza personalizzabile.
 
-**RICORDA ULTIMA RICERCA**: serve a mantenere nel campo di ricerca l'ultimo titolo inserito per non ridigiotarlo ogni volta.
+**RICORDA ULTIMA RICERCA**: serve a mantenere nel campo di ricerca l'ultimo titolo inserito per non ridigitarlo ogni volta.
 **ATTIVA/DISATTIVA CANALI**: questa impostazione ti permette di nascondere determinati canali o riattivare canali disattivati di default (kod > impostazioni > canali > attiva/disattiva canali)
 
 ![Attiva/disattiva canali](https://telegra.ph/file/aefa01164c8b0fec4277d.jpg)
@@ -20,8 +20,8 @@ _Schermata Attiva/disattiva canali_
 
 Come vedete dalla schermata qui sopra potete scegliere da dove partire:
 
-> tenere i canali già presenti ed aggiungere o eliminare i canali (i canali con il nome in verde sono già attivi).
-> selezionarli tutti in automatico. Lo sconsiglio perché in tvbox non performanti potrebbero dare problemi si lentezza.
-> non selezionare niente, qui selezioni te da zero i canali preferiti da incorporare.
+* tenere i canali già presenti ed aggiungere o eliminare i canali (i canali con il nome in verde sono già attivi).
+* selezionarli tutti in automatico. Lo sconsiglio perché in tvbox non performanti potrebbero dare problemi si lentezza.
+* non selezionare niente, qui selezioni te da zero i canali preferiti da incorporare.
 
 Questa funzione serve per velocizzare la ricerca (come ho già detto prima) o a selezionare solo i canali preferiti (se vuoi cercare solo su 2 o 3 canali perché hai sempre usato quelli e ti ci trovi bene!)
