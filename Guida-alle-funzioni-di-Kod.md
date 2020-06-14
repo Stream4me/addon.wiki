@@ -10,7 +10,7 @@ Immagina invece di usare non un normale taxy ma una DeLorean come questa :
 
 * [**Videoteca**](https://github.com/kodiondemand/addon/wiki/Videoteca)
 * [**Ricerca Globale**](https://github.com/kodiondemand/addon/wiki/Ricerca-Globale)
-* [**CANALI COMMUNITY**](https://github.com/kodiondemand/addon/wiki/Canali-Community)
+* [**Canali Community**](https://github.com/kodiondemand/addon/wiki/Canali-Community)
 * [**Download**](https://github.com/kodiondemand/addon/wiki/Download)
 * APRI NEL BROWSER
 * autoplay / checklinks
