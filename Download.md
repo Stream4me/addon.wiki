@@ -24,7 +24,7 @@ _Schermata opzioni avanzate_
 
 **OPZIONI AVANZATE**: qui trovi tutte le impostazioni tecniche del download 
 
-
+![Download](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/download.jpg)
 _Schermata sezione download_
 
 In questa sezione troverete tutti i file scaricati o in attesa di download.
