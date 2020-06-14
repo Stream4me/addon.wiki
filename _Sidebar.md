@@ -14,4 +14,4 @@
   * [Ricerca Globale](Ricerca-Globale)
   * [Canali Community](https://github.com/kodiondemand/addon/wiki/Canali-Community)
   * [Download](https://github.com/kodiondemand/addon/wiki/Download)
-  * [Apri nel browser](Apri-nel-Browser)
+  * [Apri nel browser](https://github.com/kodiondemand/addon/wiki/Apri-nel-Browser)
