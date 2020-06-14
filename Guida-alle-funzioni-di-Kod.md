@@ -8,17 +8,16 @@ Immagina invece di usare non un normale taxy ma una DeLorean come questa :
 
 ## MENU PRINCIPALE
 
-VIDEOTECA
-AGGIUNGI IN LIBERIA
-Ricerca Globale
-CANALI COMMUNITY
-DOWNLOAD
-APRI NEL BROWSER
-autoplay / checklinks
-Episodio successivo
-Videoteca "parte 2" (😂) -> cambio cartella, condivisione in rete, esportazione ecc..
-Trakt
-I miei link e condivisione degli stessi
-LIVE-raiplay
-ELEMENTUM
-MUSICA
+* [Videoteca](https://github.com/kodiondemand/addon/wiki/Videoteca)
+* [Ricerca Globale](https://github.com/kodiondemand/addon/wiki/Ricerca-Globale)
+* [CANALI COMMUNITY](https://github.com/kodiondemand/addon/wiki/Canali-Community)
+* [Download](https://github.com/kodiondemand/addon/wiki/Download)
+* APRI NEL BROWSER
+* autoplay / checklinks
+* Episodio successivo
+* Videoteca "parte 2" (😂) -> cambio cartella, condivisione in rete, esportazione ecc..
+* Trakt
+* I miei link e condivisione degli stessi
+* LIVE-raiplay
+* ELEMENTUM
+* MUSICA
