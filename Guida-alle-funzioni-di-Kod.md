@@ -9,7 +9,7 @@ Kodi on Demand non è altro che un browser che cerca all'interno dei vari siti d
 * [**Canali Community**](https://github.com/kodiondemand/addon/wiki/Canali-Community)
 * [**Download**](https://github.com/kodiondemand/addon/wiki/Download)
 * [**Apri nel browser**](https://github.com/kodiondemand/addon/wiki/Apri-nel-Browser)
-* autoplay / checklinks
+* [**Riproduzione**](https://github.com/kodiondemand/addon/wiki/Riproduzione)
 * Episodio successivo
 * Videoteca "parte 2" (😂) -> cambio cartella, condivisione in rete, esportazione ecc..
 * Trakt
