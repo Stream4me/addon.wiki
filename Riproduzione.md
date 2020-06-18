@@ -21,6 +21,3 @@ _Schermata Autoplay_
 _Schermata Controlla se i link esistono_
 
    >  - **Numero di link da controllare**: qui si sceglie quanti link controllare.
-   >  - 
-   >  - 
-   >  - 
