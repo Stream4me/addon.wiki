@@ -1,6 +1,6 @@
 # Cos'é KoD?
 
-Kodi on Demand non è altro che un browser che cerca all'interno dei vari siti di streaming, ma ti evita la rogna e il disturbo di tutti i pop-up e pubblicità invasive!
+Kodi on Demand non è altro che un browser che cerca un contenuto video all'interno dei vari siti di streaming, ma che ti evita la rogna e il disturbo di tutti i pop-up e pubblicità invasive!
 
 ## MENU PRINCIPALE
 
