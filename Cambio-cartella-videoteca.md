@@ -1,0 +1,1 @@
+La libreria di default è nella cartella dell'addon Kod, ma può essere modificata dalle impostazioni
