@@ -2,7 +2,7 @@
 
 La libreria di default è nella cartella dell'addon Kod, ma può essere modificata dalle impostazioni in questo modo:
 
-* Locale: [Cliccando sul tasto back per android o con il tasto backspace per Windows (Clicca per visualizzare il video)](https://t.me/kodiondemand/138296)
+* Locale: [Cliccando sul tasto back per android o con il tasto backspace per Windows (Clicca per visualizzare il video)](https://t.me/c/1418256809/82001)
 
 * In rete: è possibile usare una cartella in rete usando il comando **CONDIVISIONE DI WINDOWS (SMB)** e collegando ad un Nas per collegare più dispositivi alle stesse cartelle.
 
