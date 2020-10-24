@@ -2,7 +2,7 @@ Benvenuto nella guida per testare i canali e grazie per il tempo che ci
 dedichi!
 Compilando questo test assicurerai che i canali non abbiamo problemi prima di essere pubblicati sulla stabile.
 
-**SE hai impostato dei componenti aggiuntivi sul browser: Disattivali.**
+**Se hai impostato dei componenti aggiuntivi sul browser: Disattivali.**
 Li riattivi alla fine del test!
 
 ### Istruzioni
