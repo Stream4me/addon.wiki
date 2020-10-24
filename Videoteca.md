@@ -3,7 +3,7 @@
 Nella Videoteca vengono aggiunti 3 file:
 
 * TITOLOfilmSerie[canale].json: racchiude tutte le informazioni del film o serie tv: attori ruolo, link a locandina e fanart, e link al canale da dove è stato trovato.
-* TITOLOfilmSerie[tt<imdb_id].nfo: sarebbero delle info aggiuntive tra cui se il filmato è stato già visto o meno (per approfondimenti [**Wiki Kodi**](https://kodi.wiki/view/NFO_files)
+* TITOLOfilmSerie[tt<imdb_id].nfo: sarebbero delle info aggiuntive tra cui se il filmato è stato già visto o meno (per approfondimenti [**Wiki Kodi**](https://kodi.wiki/view/NFO_files))
 * TITOLOfilmSerie.strm: contiene il link allo streaming comprensibile a kodi.
 
 Ovviamente se non volete rovinare il funzionamento di KOD e Kodi _**NON TOCCATE NULLA**_.
