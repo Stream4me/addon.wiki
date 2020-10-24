@@ -17,4 +17,4 @@ Kodi on Demand non è altro che un browser che cerca un contenuto video all'inte
 * [**Live**](https://github.com/kodiondemand/addon/wiki/LIVE)
 * [**Elementum**](https://github.com/kodiondemand/addon/wiki/ELEMENTUM)
 * [**Musica**](https://github.com/kodiondemand/addon/wiki/Musica)
-* [**Adesso in onda**](https://github.com/kodiondemand/addon/wiki/)
+* [**Adesso in onda**](https://github.com/kodiondemand/addon/wiki/Adesso-in-onda)
