@@ -9,6 +9,6 @@ In questa sezione trovate tutti i canali live disponibili nei siti web che kod s
 
 2. Mediaset play
 
-3.3 Ray play
+3. Ray play
 
 In questi add-on trovate i canali live, i programmi completi e gli approfondimenti dei relativi canali.
