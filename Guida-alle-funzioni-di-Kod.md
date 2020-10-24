@@ -14,6 +14,6 @@ Kodi on Demand non è altro che un browser che cerca un contenuto video all'inte
 * [**Cambio Cartella**](https://github.com/kodiondemand/addon/wiki/Cambio-cartella-videoteca)
 * [**Trakt**](https://github.com/kodiondemand/addon/wiki/Trakt)
 * [**I miei link e condivisione degli stessi**](https://github.com/kodiondemand/addon/wiki/I-miei-link-e-condivisione-degli-stessi)
-* LIVE
+* ![**Live**](https://github.com/kodiondemand/addon/wiki/LIVE)
 * ELEMENTUM
 * MUSICA
