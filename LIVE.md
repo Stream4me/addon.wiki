@@ -1,6 +1,6 @@
 ### LIVE
 
-In questi canali trovate tutti gli add-on delle principali Tv italiane:
+In questa sezione trovate tutti i canali live disponibili nei siti web che kod supporta, ovvero rai, Mediaset e la 7:
 
 ![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/live.jpg) _Schermata Live_
 
