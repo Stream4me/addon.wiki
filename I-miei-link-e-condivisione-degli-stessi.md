@@ -1,7 +1,7 @@
 ### I miei link e condivisione degli stessi
 E' possibile salvare dei link di qualsiasi menu che trovate, attraverso la voce "Salva link" nel menu contestuale
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/salva.jpg) _Menu contestuale per salvare i link_
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/cartella%20link.jpg) _Scelta posizione_
+![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/salva1.jpg) _Menu contestuale per salvare i link_
+![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/cartella%20salva1.jpg) _Scelta posizione_
 
 Questi appariranno nella sezione "i miei link":
 
