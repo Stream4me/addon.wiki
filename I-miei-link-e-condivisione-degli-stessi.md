@@ -4,6 +4,7 @@ E' possibile salvare dei link di qualsiasi menu che trovate, attraverso la voce 
 ![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/cartella%20link.jpg) _Scelta posizione_
 
 Questi appariranno nella sezione "i miei link":
+
 ![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/salva%20link.jpg) _Come si presenta_
 
 **Crea nuova cartella...** se ti serve una cartella con nome differente<br>
