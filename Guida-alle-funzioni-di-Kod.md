@@ -11,13 +11,13 @@ All'interno di questa wiki troverete alcuni termini "specifici":
 
 ## MENU PRINCIPALE
 
-* [**Videoteca**](https://github.com/kodiondemand/addon/wiki/Videoteca)
-* [**Ricerca Globale**](https://github.com/kodiondemand/addon/wiki/Ricerca-Globale)
-* [**Canali Community**](https://github.com/kodiondemand/addon/wiki/Canali-Community)
-* [**Apri nel browser**](https://github.com/kodiondemand/addon/wiki/Apri-nel-Browser)
-* [**Riproduzione**](https://github.com/kodiondemand/addon/wiki/Riproduzione)
-* [**Episodio successivo**](https://github.com/kodiondemand/addon/wiki/Episodio-successivo)
-* [**Trakt**](https://github.com/kodiondemand/addon/wiki/Trakt)
-* [**I miei link**](https://github.com/kodiondemand/addon/wiki/I-miei-link-e-condivisione-degli-stessi)
-* [**Torrent**](https://github.com/kodiondemand/addon/wiki/torrent)
-* [**Musica**](https://github.com/kodiondemand/addon/wiki/Musica)
+* [Videoteca](https://github.com/kodiondemand/addon/wiki/Videoteca)
+* [Ricerca Globale](https://github.com/kodiondemand/addon/wiki/Ricerca-Globale)
+* [Canali Community](https://github.com/kodiondemand/addon/wiki/Canali-Community)
+* [Apri nel browser](https://github.com/kodiondemand/addon/wiki/Apri-nel-Browser)
+* [Riproduzione](https://github.com/kodiondemand/addon/wiki/Riproduzione)
+* [Episodio successivo](https://github.com/kodiondemand/addon/wiki/Episodio-successivo)
+* [Trakt](https://github.com/kodiondemand/addon/wiki/Trakt)
+* [I miei link](https://github.com/kodiondemand/addon/wiki/I-miei-link-e-condivisione-degli-stessi)
+* [Torrent](https://github.com/kodiondemand/addon/wiki/torrent)
+* [Musica](https://github.com/kodiondemand/addon/wiki/Musica)
