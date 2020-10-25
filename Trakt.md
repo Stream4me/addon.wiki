@@ -7,10 +7,10 @@
 
 Per abilitare la sincronizzazione va fatta la procedura di login sito [Trakt.tv](Trakt.tv) e poi abilitare l'omonimo addon su [trakt.tv/activate](trakt.tv/activate) passando dalle impostazioni di kodi:
 
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/trakt_activate.jpg) _Attivazione Trakt_
+![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/trakt-tv-code.png) _Attivazione Trakt_
 
 L'addon Trakt è installabile tramite la repo ufficiale di kodi in addon programmi.
 
 Oltre alla sincronizzazione si può anche votare il film o la puntata vista:
 
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/voti.png) _Schermata voti_
+![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/voti.jpg) _Schermata voti_
