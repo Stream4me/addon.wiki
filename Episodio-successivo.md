@@ -1,4 +1,4 @@
-Questa voce (Kod > Impostazioni > Videoteca) serve a far partire l'episodio successivo come su tutti gli altri servizi di streamin online. 
+Questa voce (KoD > Impostazioni > Videoteca -> al termine della riproduzione) serve a far partire l'episodio successivo non appena si termina la visione.
 
 ![Episodio successivo](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/episodio_successivo.jpg)
 _Schermata Episodio successivo_

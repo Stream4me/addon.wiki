@@ -1,6 +1,6 @@
 ### Musica
 
-In questa sezione sono racchiusi 3 diverse posizioni di ricerca:
+Sono disponibili alcuni canali contenenti musica. Si possono trovare in canali -> Musica
 
 1. IlCorSaRoNeRo: Ricerca nel canale torrent (Avviabile tramite Elementum)
 

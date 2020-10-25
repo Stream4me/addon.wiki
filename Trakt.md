@@ -1,6 +1,7 @@
-### Trakt ![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/logo-trakt.png)
+![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/logo-trakt.png)
 
-[Trakt.tv](https://trakt.tv/) è un servizio online,che previa registrazione ed installazione del relativo addon, permette di sincronizzare ciò che vedi da un device all'altro; non di tenere traccia del punto di visione (a che minuto hai interrotto su un device per riprenderlo da un'altra parte.
+[Trakt.tv](https://trakt.tv/) è un servizio online che, previa registrazione ed installazione del relativo addon, permette di sincronizzare ciò che vedi da un device all'altro.
+**Non tiene traccia del punto di visione ma solo le puntate o i film che hai visto per intero**
 
 ![Impostazioni Trakt](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/trakt.jpg) _Impostazioni Trakt_
 

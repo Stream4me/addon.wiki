@@ -1,3 +1,3 @@
-**APRI NEL BROWSER**: questo comando lo trovate nel menu contestuale e serve a controllare che il link che non funziona su Kod sia effettivamente funzionante su browser (**comando non funzionante su Raspberry con libreElec, coreElec o qualsiasi dispositivo in cui non è installato un browser web**).
+**APRI NEL BROWSER**: questo comando lo trovate nel menu contestuale e serve a controllare che il link che non funziona su KoD sia effettivamente funzionante su browser (**comando non funzionante su Raspberry con libreElec, coreElec o qualsiasi dispositivo in cui non è installato un browser web**).
 
 ![Apri nel broser](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/photo_2020-06-14_23-41-41.jpg)

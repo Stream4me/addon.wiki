@@ -8,14 +8,14 @@ In questa schermata delle impostazioni possiamo trovare quattro impostazioni che
 
 * **QUALITÁ**: scegi la qualità con cui avviare i filmati.
 
-* **AUTOPLAY**: serve ad abilitare l'autoplay (Kod > Impostazioni >Riproduzione > Abilita l'autoplay in tutti i canali supportati). Nel momento in cui si clicca su un risultato della ricerca, Kod avvierà il server più veloce
+* **AUTOPLAY**: serve ad abilitare l'autoplay (KoD > Impostazioni >Riproduzione > Abilita l'autoplay in tutti i canali supportati). Nel momento in cui si clicca su un risultato della ricerca, KoD avvierà il server più veloce
 
 ![AUTOPLAY](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/autoplay.jpg)
 _Schermata Autoplay_
 
    >  - **Nascondi la selezione del server**: nasconde la lista dei server nel momento in cui esci dalla riproduzione del filmato.
 
-* **CONTROLLA SE I LINK ESISTONO**: permette di controllare che i risultati della ricerca siano funzionante (non sempre sono perfetti i risultati).
+* **CONTROLLA SE I LINK ESISTONO**: permette di controllare che i risultati della ricerca siano funzionanti (non sempre sono perfetti i risultati).
 
 ![Link esistenti](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/controlla%20links.jpg)
 _Schermata Controlla se i link esistono_
