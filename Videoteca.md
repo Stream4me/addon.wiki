@@ -28,7 +28,6 @@ La cartella può essere modificata dalle impostazioni e si può scegliere sia un
 * Locale: [Cliccando sul tasto back per android o con il tasto backspace per Windows (Clicca per visualizzare il video)](https://t.me/c/1418256809/82001)
 * In rete: è possibile usare una cartella di rete (ad esempio un NAS) usando il comando **CONDIVISIONE DI WINDOWS (SMB)** per condividere la videoteca su più dispositivi.
 ![Condivisione di Windows (SMB)](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/rete.jpg)
-_Condivisione di Windows (SMB)_
 
 Sempre nelle impostazioni è disponibile un comando per esportarla/importarla sottoforma di archivio Zip
 ![Esporta Videoteca](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/esporta.jpg)
