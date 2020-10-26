@@ -1,5 +1,3 @@
-### Torrent
-
 E' possibile vedere contenuti presenti sui torrent se i siti ne contengono, ma è necessario che sia installato l'addon Elementum.<br>
 In sua mancanza KoD ti chiederà se vuoi installarlo e in caso affermativo proverà ad installarlo in autonomia.
 

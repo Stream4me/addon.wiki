@@ -1,5 +1,3 @@
-# VIDEOTECA
-
 Serve a salvarti film e serie per vederli successivamente.
 Questo è particolarmente utile per le serie, dato che di default le puntate già viste vengono segnalate come tali.<br>
 Inoltre se non hai finito di guardare una puntata (o un film) viene salvato il punto in cui sei arrivato, indipendentemente dalla fonte (puoi iniziare a guardare da un server e continuare il giorno dopo da un'altro).<br> 

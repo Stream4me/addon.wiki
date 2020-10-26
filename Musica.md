@@ -1,5 +1,3 @@
-### Musica
-
 Sono disponibili alcuni canali contenenti musica. Si possono trovare in canali -> Musica
 
 1. IlCorSaRoNeRo: Ricerca nel canale torrent (Avviabile tramite Elementum)
