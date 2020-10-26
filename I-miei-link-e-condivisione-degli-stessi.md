@@ -5,7 +5,8 @@ E' possibile salvare dei link di qualsiasi menu che trovate, attraverso la voce 
 
 Questi appariranno nella sezione "i miei link":
 
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/salva%20link.jpg) _Come si presenta_
+![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/salva%20link.jpg) <br>
+_Come si presenta_
 
 **Crea nuova cartella...** se ti serve una cartella con nome differente<br>
 **Gestisci le liste dei link** per vedere le impostazioni dei link
@@ -28,12 +29,12 @@ Cliccando su una lista abbiamo cinque voci:
 - Elimina lista : cancella la lista selezionata
 - Informazioni lista : da delle informazioni sulla lista, quantità di cartelle e link
 
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/uload.jpg) 
+![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/uload.jpg) <br>
 _Risultato della condivisione File_id_
 
 L'ultima voce delle opzioni delle liste è composta da altre quattro voci:
 
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/condivisione.jpg) 
+![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/condivisione.jpg) <br>
 _Opzioni Crea/scarica lista / info ..._
 
 **Crea nuova lista** : permette di creare una nuova lista
