@@ -3,5 +3,5 @@ Torna anche utile per controllare che un link che non funziona su KoD sia effett
 
 **Su libreElec, coreElec o qualsiasi dispositivo in cui non è installato un browser web apparirà un link corto per la visualizzazione su un altro dispotivo**
 
-![Menu contestuale](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/apri%20nel%20browser.png)
+![Menu contestuale](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/apri%20nel%20browser.jpg)
 _Apri nel browser_
