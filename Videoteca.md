@@ -21,7 +21,7 @@ Aggiungendo un contenuto, nella cartella che avete scelto (di default .kodi/user
 
 * TITOLOfilmSerie[<canale>].json: racchiude tutte le informazioni del film o serie TV: attori ruolo, link a locandina e fanart, e link al canale da dove è stato trovato.
 * TITOLOfilmSerie[<imdb_id>].nfo: sono delle informazioni aggiuntive tra cui: tempo di visione e se il contenuto è stato visto oppure no (per approfondimenti [**Wiki Kodi**](https://kodi.wiki/view/NFO_files))
-* TITOLOfilmSerie.strm: contiene il link allo streaming comprensibile a kodi.
+* TITOLOfilmSerie.strm: contiene il link allo streaming comprensibile a Kodi.
 
 La cartella può essere modificata dalle impostazioni e si può scegliere sia un percorso locale che in rete:
 * Locale: [Cliccando sul tasto back per android o con il tasto backspace per Windows (Clicca per visualizzare il video)](https://t.me/c/1418256809/82001)
