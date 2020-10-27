@@ -6,7 +6,9 @@ _Potrebbe, per svariati motivi, non rilevare tutti i risultati effettivamente pr
 * **RICERCHE SALVATE**: mostra le ultime 10 ricerche effettuate e permette di rifarle con un click
 * **ALTRE OPZIONI/RICERCA ALTERNATIVA**: permette di navigare i database di TMDB/IMDB/Trakt.tv/MyAnimeList
 * **CANALI inclusi nella ricerca**: puoi scegliere in quali canali cercare (equivale ad andare in impostazioni di KoD > ricerca > canali da includere)
+
 ![Canali inclusi nella ricerca](https://telegra.ph/file/d944c59fa6dadb5fdce78.jpg)
+
 selezionando una opzione dalla finestra che appare verranno preselezionati alcuni canali (Es. selezionando Modifica partendo da Documentari, verranno selezionati tutti i canali che contengono  documentari, escludendo tutti gli altri)
 nella finestra successiva potrai affinare la selezione rimuovendo o aggiungendo ulteriori canali dove puoi aggiungere o togliere i canali che desideri.
 
