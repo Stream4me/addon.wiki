@@ -1,6 +1,6 @@
 Serve, sostanzialmente, a salvare i collegamenti di film e serie TV per poterli vedere successivamente.
 Questo è particolarmente utile per le serie TV, per poter tenere traccia delle puntate viste.<br>
-Inoltre se non hai finito di guardare una puntata (o un film) viene salvato il punto in cui sei arrivato, indipendentemente dalla fonte (puoi iniziare a guardare da un server e continuare il giorno dopo da un'altro).<br> 
+Inoltre se non hai finito di guardare una puntata (o un film) viene salvato il punto in cui sei arrivato, indipendentemente dalla fonte (puoi iniziare a guardare da un server e continuare il giorno dopo da un altro).<br> 
 Ovviamente si aggiornerà in automatico con  l'uscita di nuovi episodi (se sono serie TV o cartoon).
 Puoi modificare quando e se cercare nuovi episodi da impostazioni -> videoteca -> configura videoteca.
 
