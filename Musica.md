@@ -4,6 +4,6 @@ Sono disponibili alcuni canali contenenti musica. Si possono trovare in canali -
 
 2. Metal Video: Sito dedicato alla musica Metal
 
-3. TuneIn: add-on famoso per la musica e le radio web
+3. TuneIn: Famoso sito con radio e podcast da tutto il mondo
 
 ![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/musica.jpg) _Schermata Sezione Musica_
