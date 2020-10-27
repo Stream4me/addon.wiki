@@ -37,7 +37,7 @@ L'ultima voce delle opzioni delle liste è composta da altre quattro voci:
 ![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/condivisione.jpg) <br>
 _Opzioni Crea/scarica lista / info..._
 
-**Crea nuova lista** : permette di creare una nuova lista
+**Crea nuova lista**: permette di creare una nuova lista
 
 **Scarica la lista utilizzando il codice tinyupload**: permette di usare un File_Id per importare una lista
 
