@@ -6,7 +6,7 @@ Puoi modificare quando e se cercare nuovi episodi da impostazioni -> videoteca -
 
 Se hai fatto la prima configurazione, i contenuti aggiunti si sincronizzeranno automaticamente con libreria di Kodi, permettendo quindi di mostrarli sottoforma di widget nel menu principale di Kodi.
 
-##Come aggiungere un contenuto alla videoteca
+## Come aggiungere un contenuto alla videoteca
 
 Esiste un apposito pulsante nel menu contestuale e nella lista dei server (per i film) e in quella delle puntate (per le serie/anime)
 
