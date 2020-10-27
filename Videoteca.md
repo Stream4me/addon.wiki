@@ -1,13 +1,14 @@
-Serve a salvarti film e serie per vederli successivamente.
-Questo è particolarmente utile per le serie, dato che di default le puntate già viste vengono segnalate come tali.<br>
+Serve, sostanzialmente, a salvare i collegamenti di film e serie TV per poterli vedere successivamente.
+Questo è particolarmente utile per le serie TV, per poter tenere traccia delle puntate viste.<br>
 Inoltre se non hai finito di guardare una puntata (o un film) viene salvato il punto in cui sei arrivato, indipendentemente dalla fonte (puoi iniziare a guardare da un server e continuare il giorno dopo da un'altro).<br> 
-Ovviamente si aggiornerà in automatico con  l'uscita di nuovi episodi (se sono serie TV o cartoon), puoi modificare quando e se cercare nuovi episodi da impostazioni -> videoteca -> configura videoteca.
+Ovviamente si aggiornerà in automatico con  l'uscita di nuovi episodi (se sono serie TV o cartoon).
+Puoi modificare quando e se cercare nuovi episodi da impostazioni -> videoteca -> configura videoteca.
 
-Se hai fatto la prima configurazione, i contenuti aggiunti si aggiungeranno in automatico anche alla libreria di Kodi, permettendo quindi di mostrarli sottoforma di widget nel menu principale di Kodi.
+Se hai fatto la prima configurazione, i contenuti aggiunti si sincronizzeranno automaticamente con libreria di Kodi, permettendo quindi di mostrarli sottoforma di widget nel menu principale di Kodi.
 
 ##Come aggiungere un contenuto alla videoteca
 
-Esiste un apposito pulsante nel menu contestuale e nella lista dei server (per i film) e delle puntate (per le serie/anime)
+Esiste un apposito pulsante nel menu contestuale e nella lista dei server (per i film) e in quella delle puntate (per le serie/anime)
 
 ![Menu contestuale](img/videoteca-menu-contestuale.png)
 _Menu contestuale (su pc/Mac tasto dx del mouse, su android/iOS tenendo  premuto a lungo sulla voce selezionata e su tvbox con il tasto ok del telecomando)_
@@ -18,8 +19,8 @@ _Aggiungi in libreria sezione film/serie tv_
 ## File salvati
 Aggiungendo un contenuto, nella cartella che avete scelto (di default .kodi/userdata/addon_data/plugin.video.kod/videolibrary/) vengono aggiunti 3 file:
 
-* TITOLOfilmSerie[canale].json: racchiude tutte le informazioni del film o serie tv: attori ruolo, link a locandina e fanart, e link al canale da dove è stato trovato.
-* TITOLOfilmSerie[tt<imdb_id].nfo: sarebbero delle info aggiuntive tra cui se il filmato è stato già visto o meno (per approfondimenti [**Wiki Kodi**](https://kodi.wiki/view/NFO_files))
+* TITOLOfilmSerie[<canale>].json: racchiude tutte le informazioni del film o serie TV: attori ruolo, link a locandina e fanart, e link al canale da dove è stato trovato.
+* TITOLOfilmSerie[<imdb_id>].nfo: sono delle informazioni aggiuntive tra cui: tempo di visione e se il contenuto è stato visto oppure no (per approfondimenti [**Wiki Kodi**](https://kodi.wiki/view/NFO_files))
 * TITOLOfilmSerie.strm: contiene il link allo streaming comprensibile a kodi.
 
 La cartella può essere modificata dalle impostazioni e si può scegliere sia un percorso locale che in rete:
