@@ -1,4 +1,5 @@
 E' possibile salvare dei link di qualsiasi menu che trovate, attraverso la voce "Salva link" nel menu contestuale
+
 ![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/salva1.jpg)
 ![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/cartella%20salva1.jpg)
 
@@ -23,9 +24,9 @@ Qui possiamo creare nuove liste o gestire quelle esistenti.
 Cliccando su una lista abbiamo cinque voci:
 
 - Imposta come lista attiva : decidi quale lasciare attiva (se ne abbiamo più di una)
-- Rinomina lista : rinomini la lista corrente
-- Condividi con Tinyupload : permette di creare un codice di condivisione
-- Elimina lista : cancella la lista selezionata
+- Rinomina lista: rinomini la lista corrente
+- Condividi con Tinyupload: permette di creare un codice di condivisione
+- Elimina lista: cancella la lista selezionata
 - Informazioni lista : da delle informazioni sulla lista, quantità di cartelle e link
 
 ![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/uload.jpg) <br>
@@ -34,17 +35,17 @@ _Risultato della condivisione File_id_
 L'ultima voce delle opzioni delle liste è composta da altre quattro voci:
 
 ![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/condivisione.jpg) <br>
-_Opzioni Crea/scarica lista / info ..._
+_Opzioni Crea/scarica lista / info..._
 
 **Crea nuova lista** : permette di creare una nuova lista
 
-**Scarica la lista utilizzando il codice tinyupload** : permette di usare un File_Id per imporare una lista
+**Scarica la lista utilizzando il codice tinyupload**: permette di usare un File_Id per importare una lista
 
 ![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/fileid.jpg)
 
-**Scarica la lista da un link diretto** : permette di usare un link per imporare una lista
+**Scarica la lista da un link diretto**: permette di usare un link per importare una lista
 
-**Informazioni sulle liste** : 
+**Informazioni sulle liste**: 
 
 ![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/info.jpg)
 
