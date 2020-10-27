@@ -1,18 +1,19 @@
 Nella sezione "Ricerca globale" è possibile ricercare un contenuto su diversi canali, queste sono le opzioni possibili:
 * **CERCA PER TITOLO**: cerca sui siti selezionati la stringa esatta immessa, mostrando tutti i risultati che appaiono
-* **CERCA FILM/SERIE**: la ricerca sarà mirata al film o alla seri tv scelta (gli anime contano come serie tv se sono a puntate, film se sono film) escludendo tutti i risultati che non c'entrano.<br>
+* **CERCA FILM/SERIE**: la ricerca sarà mirata al film o alla serie tv scelta (gli anime contano come serie tv se sono a puntate, film se sono film) escludendo tutti i risultati che non c'entrano.<br>
 _Potrebbe, per svariati motivi, non rilevare tutti i risultati effettivamente presenti_
 * **CERCA ATTORI/ATTRICI**: come da titolo
 * **RICERCHE SALVATE**: mostra le ultime 10 ricerche effettuate e permette di rifarle con un click
-* **ALTRE OPZIONI/RICERCA ALTERNATIVA**: permette di navigare i database di TMDB/IMDB/myanimelist
+* **ALTRE OPZIONI/RICERCA ALTERNATIVA**: permette di navigare i database di TMDB/IMDB/Trakt.tv/MyAnimeList
 * **CANALI inclusi nella ricerca**: puoi scegliere in quali canali cercare (equivale ad andare in impostazioni di KoD > ricerca > canali da includere)
 ![Canali inclusi nella ricerca](https://telegra.ph/file/d944c59fa6dadb5fdce78.jpg)
-questi settaggi ti fanno partire segnando come attivi per la ricerca solo i canali che hanno documentari (ad esempio), poi ti si aprirà un menù dove puoi aggiungere o togliere i canali che desideri, ma anche lasciando tutto com'è troverai qualche film di sicuro dato che molti canali oltre ai documentari hanno anche film e serie. Serve per avere una base di partenza personalizzabile.
+selezionando una opzione dalla finestra che appare verranno preselezionati alcuni canali (Es. selezionando Modifica partendo da Documentari, verranno selezionati tutti i canali che contengono  documentari, escludendo tutti gli altri)
+nella finestra successiva potrai affinare la selezione rimuovendo o aggiungendo ulteriori canali dove puoi aggiungere o togliere i canali che desideri.
 
 # Configura ricerca
 Apre il relativo menu delle impostazioni, ecco alcuni settaggi degni di nota:
 
-**RICORDA ULTIMA RICERCA**: serve a mantenere nel campo di ricerca l'ultimo titolo inserito per non ridigitarlo nuovamente.
-**MOSTRA RISULTATI**: se si sceglie "tutto insieme" nella ricerca per titolo i risultati non saranno divisi per canale ma ovviamente tutti insieme, se invece si usa "cerca film" appariranno direttamente tutti i server trovati su tutti i canali in cui si è cercato
+**RICORDA ULTIMA RICERCA**: serve a mantenere nel campo di ricerca l'ultimo titolo inserito per non digitarlo nuovamente.
+**MOSTRA RISULTATI**: se si sceglie "tutto insieme" nella ricerca per titolo i risultati non saranno divisi per canale ma, ovviamente, tutti insieme, se invece si usa "cerca film" appariranno direttamente tutti i server trovati su tutti i canali in cui si è cercato
 **NUMERO DI THREADS DELLA RICERCA**: le richieste ai siti web vengono fatte in contemporanea, questo numero indica quante (0=scelto dal sistema operativo).<br>
 Modificare questo valore potrebbe migliorare la velocità su alcuni dispositivi
