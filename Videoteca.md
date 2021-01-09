@@ -1,10 +1,12 @@
 Serve, sostanzialmente, a salvare i collegamenti di film e serie TV per poterli vedere successivamente.
 Questo è particolarmente utile per le serie TV, per poter tenere traccia delle puntate viste.<br>
-Inoltre se non hai finito di guardare una puntata (o un film) viene salvato il punto in cui sei arrivato, indipendentemente dalla fonte (puoi iniziare a guardare da un server e continuare il giorno dopo da un altro).<br> 
+Se non hai finito di guardare una puntata (o un film) verrà salvato il punto in cui sei arrivato, indipendentemente dalla fonte (puoi iniziare a guardare da un server e continuare il giorno dopo da un altro).<br> 
+E' possibile inoltre [riprodurre automaticamente l'episodio successivo al termine del precedente](https://github.com/kodiondemand/addon/wiki/Episodio-successivo).
+
 Ovviamente si aggiornerà in automatico con  l'uscita di nuovi episodi (se sono serie TV o cartoon).
 Puoi modificare quando e se cercare nuovi episodi da impostazioni -> videoteca -> configura videoteca.
 
-Se hai fatto la prima configurazione, i contenuti aggiunti si sincronizzeranno automaticamente con libreria di Kodi, permettendo quindi di mostrarli sottoforma di widget nel menu principale di Kodi.
+Se l'opzione "Aggiungi la videoteca di KoD alla libreria di kodi" è stata selezionata, i contenuti aggiunti si sincronizzeranno automaticamente con libreria di Kodi, permettendo quindi di mostrarli sottoforma di widget nel menu principale di Kodi.
 
 ## Come aggiungere un contenuto alla videoteca
 
