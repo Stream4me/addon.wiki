@@ -1,10 +1,13 @@
 Prima di leggere questa sezione dai un'occhiata alla [sezione sviluppo add-on ufficiale di kodi](https://kodi.wiki/view/Add-on_development).
 
 Come avrete letto dalla wiki di kodi, un addon viene chiamato ogni qualvolta si clicca un item in una sua sezione (o viene richiamato esternamente), effettua delle operazioni ed eventualmente ritorna altri item.
+
 Ad esempio, quando si naviga all'interno delle varie sezioni, ogni volta che si clicca, l'addon viene chiamato e termina la sua esecuzione mostrando gli item sottostanti.
-Per fare in modo che l'addon sappia [b]cosa[/b] deve fare, ogni item ha un URL fatto in questo modo:
-plugin://plugin.video.nome/?parametri
-Questa sezione spiega il processo di [serializzazione](https://it.wikipedia.org/wiki/Serializzazione) usato da KoD per salvare negli item che crea tutte le info necessarie, per poi ricostruirle quando quegli item vengono selezionati (deserializzazione)
+
+Per fare in modo che l'addon sappia cosa deve fare, ogni item ha un URL fatto in questo modo:<br>
+plugin://plugin.video.nome/?parametri <br>
+Questa sezione spiega il processo di [serializzazione](https://it.wikipedia.org/wiki/Serializzazione) usato da KoD per salvare negli item che crea tutte le info necessarie, per poi ricostruirle quando quegli item vengono selezionati (deserializzazione).
+
 Le logiche utilizzate sono state ereditate dall'addon Alfa, che a sua volte le ha ereditate dal defunto pelisalacarta. Per quanto vecchie sono ancora molto efficaci.
 
 # La classe Item
@@ -16,8 +19,8 @@ it.parametro = ['1', '2']  # assegno un parametro arbirario, posso usare una lis
 ```
 
 ## Creazione e lettura URL
-Gli oggetti di tipo Item, per essere rappresentati sottoforma di URL vengono prima convertiti in JSON e poi in base64 (in modo che diventi un URL valido), esempio:
-plugin://plugin.video.kod/?ewogICAgImNoYW5uZWwiOiAic2VhcmNoIiwKICAgICJhY3Rpb24iOiAibmV3X3NlYXJjaCIsCiAgICAibW9kZSI6ICJhbGwiCn0=
+Gli oggetti di tipo Item, per essere rappresentati sottoforma di URL vengono prima convertiti in JSON e poi in base64 (in modo che diventi un URL valido), esempio:<br>
+plugin://plugin.video.kod/?ewogICAgImNoYW5uZWwiOiAic2VhcmNoIiwKICAgICJhY3Rpb24iOiAibmV3X3NlYXJjaCIsCiAgICAibW9kZSI6ICJhbGwiCn0= <br>
 Se decodificate la parte dopo il ? vedrete che si tratta di questo JSON
 ```
 {
@@ -30,4 +33,5 @@ Se decodificate la parte dopo il ? vedrete che si tratta di questo JSON
 ## Lanciare comandi specifici
 Ciò che dice a KoD quale comando eseguire sono i parametri "channel" e "action": channel indica di quale canale si tratta (ovvero file .py in channels/) e "action" la funzione da chiamare.
 Per tutte le funzioni "extra" basta usare action, siccome non si riferiscono a nessun canale in particolare.
+
 Il file che si occupa di decidere cosa fare in base all'oggetto item selezionato è platformcode/launcher.py
