@@ -10,8 +10,9 @@ Questa sezione spiega il processo di [serializzazione](https://it.wikipedia.org/
 
 Le logiche utilizzate sono state ereditate dall'addon Alfa, che a sua volte le ha ereditate dal defunto pelisalacarta. Per quanto vecchie sono ancora molto efficaci.
 
-# La classe Item
-Tutte le sezioni vengono rappresentate attraverso oggetti di questa classe, i cui parametri vengono utilizzati per la creazione dei [ListItem](https://codedocs.xyz/xbmc/xbmc/group__python__xbmcgui__listitem.html) di kodi, e che viene convertita in un URL.
+# La classe [Item](https://github.com/kodiondemand/addon/blob/master/core/item.py)
+Gli oggetti di questa classe rappresentano i singoli item presenti in tutte le sezioni, ovvero i [ListItem](https://codedocs.xyz/xbmc/xbmc/group__python__xbmcgui__listitem.html) di kodi.<br>
+Per poter passare tutti i parametri necessari gli oggetti di questo tipo vengono convertiti in URL e poi ri-convertiti in oggetti quando l'utente li seleziona (serializzazione e deserializzazione, come indicato prima).<br>
 Oltre a tutti i parametri "fissi" che vengono letti ed interpretati da kodi (title, thumbnail ecc..) è possibile inserire altri parametri a piacere, l'importante è che siano convertibili in JSON(poi vedrete perchè)
 ```python
 it = Item(title="titolo mostrato in kodi", thumbnail="URL della thumbnail che kodi visualizzerà")
@@ -19,8 +20,10 @@ it.parametro = ['1', '2']  # assegno un parametro arbirario, posso usare una lis
 ```
 
 ## Creazione e lettura URL
-Gli oggetti di tipo Item, per essere rappresentati sottoforma di URL vengono prima convertiti in JSON e poi in base64 (in modo che diventi un URL valido), esempio:<br>
-plugin://plugin.video.kod/?ewogICAgImNoYW5uZWwiOiAic2VhcmNoIiwKICAgICJhY3Rpb24iOiAibmV3X3NlYXJjaCIsCiAgICAibW9kZSI6ICJhbGwiCn0= <br>
+Gli oggetti di tipo Item, per essere rappresentati sottoforma di URL vengono prima convertiti in JSON e poi in base64 (in modo che diventi un URL valido), esempio:
+```
+plugin://plugin.video.kod/?ewogICAgImNoYW5uZWwiOiAic2VhcmNoIiwKICAgICJhY3Rpb24iOiAibmV3X3NlYXJjaCIsCiAgICAibW9kZSI6ICJhbGwiCn0=
+```
 Se decodificate la parte dopo il ? vedrete che si tratta di questo JSON
 ```
 {
@@ -31,7 +34,25 @@ Se decodificate la parte dopo il ? vedrete che si tratta di questo JSON
 ```
 
 ## Lanciare comandi specifici
-Ciò che dice a KoD quale comando eseguire sono i parametri "channel" e "action": channel indica di quale canale si tratta (ovvero file .py in channels/) e "action" la funzione da chiamare.
+Ciò che dice a KoD quale comando eseguire sono i parametri "channel" e "action": channel indica di quale canale si tratta (ovvero file .py in [channels/ on in specials/](https://github.com/kodiondemand/addon/wiki/Struttura)) e "action" la funzione da chiamare.
 Per tutte le funzioni "extra" basta usare action, siccome non si riferiscono a nessun canale in particolare.
 
-Il file che si occupa di decidere cosa fare in base all'oggetto item selezionato è platformcode/launcher.py
+Il modulo che si occupa di decidere cosa fare in base all'oggetto item selezionato è [platformcode.launcher](https://github.com/kodiondemand/addon/blob/master/platformcode/launcher.py).
+
+Oltre a lanciare la funzione selezionata gli passa anche l'oggetto Item, cosicchè possa ottenere ulteriori istruzioni, se presenti. Nell'esempio sopra verrà chiamata la funzione new_search del modulo specials.search, che otterrà come parametro l'item e da esso ricaverà "mode" (che gli indica che tipo di ricerca effettuare).
+
+## Gli infoLabels
+Ogni oggetto Item ha al suo interno un'altro oggetto chiamato infoLabels, che estende dict e contiene [le informazioni che le skin leggono](https://codedocs.xyz/xbmc/xbmc/group__python__xbmcgui__listitem.html#ga0b71166869bda87ad744942888fb5f14)
+
+Queste info possono essere inserite manualmente accedendo all'oggetto ed utilizzandolo come dict
+```python
+item.infoLabels["title"] = "TITOLO"
+```
+Tipicamente viene compilato dagli scraper dei canali con le info presenti sul sito e poi sovrascritto dallo scraper di TMDb nel caso venga trovata una corrispondenza.
+
+Per semplicità sono state create proprietà speciali di Item che vanno a modificare proprio gli infoLabels
+```
+"contentTitle", "contentPlot", "contentSerieName", "show", "contentType", "contentEpisodeTitle",
+"contentSeason", "contentEpisodeNumber", "contentThumbnail", "plot", "duration", "contentQuality",
+"quality"
+```
