@@ -14,6 +14,7 @@
   
 * [Struttura e funzionamento (per sviluppatori)](https://github.com/kodiondemand/addon/wiki/per-sviluppatori)
   * [Struttura](https://github.com/kodiondemand/addon/wiki/Struttura)
+  * [Funzionamento di base](https://github.com/kodiondemand/addon/wiki/Funzionamento)
   * [Installazione e aggiornamenti](https://github.com/kodiondemand/addon/wiki/aggiornamenti)
   * [Modalità di sviluppo](https://github.com/kodiondemand/addon/wiki/dev-mode)
   * [Canale di esempio](https://github.com/kodiondemand/addon/wiki/canale-di-esempio)
