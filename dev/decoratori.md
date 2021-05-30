@@ -22,7 +22,7 @@ Utilizza le seguenti variabili:
 * tvshow
 * anime
 >creano i corrispettivi menu "di primo livello" (ed i sottomenù,leggi sotto)
-![esempio con film e tvshow](img/filmTVshow.png)
+![esempio con film e tvshow](../img/filmTVshow.png)
 >Si tratta di liste, in cui il primo valore è l'url relativo (il dominio è sottinteso quello del canale, se l'url relativo è vuoto è possibile ometterlo) e gli altri tuple che rappresentano i sottomenù, costituite in questo modo:<br>
 (nome menu, [url, funzione, argomenti])
 ```python
@@ -40,7 +40,7 @@ tvshow = ['/serietv/',
 ```
 * top
 >crea solo menu "di primo livello"
-![top](img/top.png)
+![top](../img/top.png)
 >L'utilizzo è identico, solo che non possiede il primo valore (e non saranno sottomenù ma menu di primo livello).
 ```python
 top = [('Novità',['', 'peliculas', 'new', 'tvshow']),

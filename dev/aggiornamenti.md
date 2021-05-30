@@ -17,7 +17,7 @@ All'avvio di kodi l'updater chiama le api di GitHub per vedere qual è l'ultimo 
 se ci sono commit nuovi, scarica le relative patch (generate da github) e le applica in locale.<br>
 Per tenere conto del commit attuale, usa un file apposito (last_commit.txt).<br>
 Per vedere a che commit si trova il tuo KoD, basta aprirlo e guardare il numero nella sezione aiuto
-![commit hash](img/commit.png)<br>
+![commit hash](../img/commit.png)<br>
 Per poi confrontarlo con la [lista dei commit](https://github.com/kodiondemand/addon/commits/stable)
 
 ## KoD beta e KoD stable

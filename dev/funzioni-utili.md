@@ -24,7 +24,7 @@ In caso di link corti, i provider supportati verranno rilevati e verrà tentato 
 ## hdpass_get_servers
 Scraper per hdpass.online, per intenderci:
 
-![hdpass](img/hdpass.png)
+![hdpass](../img/hdpass.png)
 
 Esempio di utilizzo:
 ```python
