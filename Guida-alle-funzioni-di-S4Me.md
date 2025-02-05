@@ -1,5 +1,5 @@
 # Cos'è S4Me?
-Kodi on Demand è un add-on per Kodi per cercare e guardare contenuti sul web.
+Stream4Me è un add-on per Kodi per cercare e guardare contenuti sul web.
 
 **I proprietari di questo add-on non ospitano né distribuiscono nessuno dei contenuti visualizzabili tramite questo add-on né hanno alcuna affiliazione con i fornitori di contenuti.**
 

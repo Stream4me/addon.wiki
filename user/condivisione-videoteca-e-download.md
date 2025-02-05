@@ -7,7 +7,7 @@ Un [NAS](https://it.wikipedia.org/wiki/Network_Attached_Storage) o un dispositiv
 * Crea una condivisione di rete oppure utilizza una già esistente<br>
 Alcuni modem fanno anche da server Samba, permettendo di attaccare una chiavetta usb / hard disk e di condividerla in rete
 * Ripeti per ogni dispositivo:
-1) Copia nella cartella in questione tutti i file che trovi nel percorso .kodi/userdata/addon_data/plugin.video.kod/videolibrary e l'intera cartella .kodi/userdata/addon_data/plugin.video.kod/downloads<br>
+1) Copia nella cartella in questione tutti i file che trovi nel percorso .kodi/userdata/addon_data/plugin.video.s4me/videolibrary e l'intera cartella .kodi/userdata/addon_data/plugin.video.s4me/downloads<br>
 Facoltativo, se si parte da 0 o si vuole deliberatamente perdere le serie salvate e i download si può saltare, ma è assolutamente necessario creare a mano le cartelle
 2) Apri kodi e vai in impostazioni -> Elemento -> Libreria -> Gestisci sorgente -> Video -> Aggiungi video
  e aggiungi separatamente le 2 cartelle (CINE e SERIES) che hai copiato (esplora -> convidivione SMB e dovresti trovarla)<br>

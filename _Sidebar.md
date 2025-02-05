@@ -1,4 +1,4 @@
-* [Guida alle funzioni di Kod](https://github.com/stream4me/addon/wiki/Guida-alle-funzioni-di-Kod)
+* [Guida alle funzioni di S4Me](https://github.com/stream4me/addon/wiki/Guida-alle-funzioni-di-S4Me)
     * [Videoteca](https://github.com/stream4me/addon/wiki/Videoteca)
     * [Ricerca Globale](https://github.com/stream4me/addon/wiki/Ricerca-Globale)
     * [Canali Community](https://github.com/stream4me/addon/wiki/Canali-Community)

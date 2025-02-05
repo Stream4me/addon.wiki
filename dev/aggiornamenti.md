@@ -27,7 +27,7 @@ Lo sviluppo avviene su 2 rami:
 
 ## Installazione
 Per toglierci anche il "peso" di rigenerare ogni tanto lo zip di installazione,
-Abbiamo creato un installer, che altro non fa che "fingersi" kod,
+Abbiamo creato un installer, che altro non fa che "fingersi" l'addon,
 scaricare lo zip da GitHub (in modo da essere sempre aggiornato) ed
 installarlo (di fatto, cancellandosi).<br>
 Per velocizzare le cose, nel frattempo vi chiederà di impostare la videoteca.

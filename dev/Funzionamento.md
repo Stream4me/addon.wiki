@@ -22,7 +22,7 @@ it.parametro = ['1', '2']  # assegno un parametro arbirario, posso usare una lis
 ## Creazione e lettura URL
 Gli oggetti di tipo Item, per essere rappresentati sottoforma di URL vengono prima convertiti in JSON e poi in base64 (in modo che diventi un URL valido), esempio:
 ```
-plugin://plugin.video.kod/?ewogICAgImNoYW5uZWwiOiAic2VhcmNoIiwKICAgICJhY3Rpb24iOiAibmV3X3NlYXJjaCIsCiAgICAibW9kZSI6ICJhbGwiCn0=
+plugin://plugin.video.s4me/?ewogICAgImNoYW5uZWwiOiAic2VhcmNoIiwKICAgICJhY3Rpb24iOiAibmV3X3NlYXJjaCIsCiAgICAibW9kZSI6ICJhbGwiCn0=
 ```
 Se decodificate la parte dopo il ? vedrete che si tratta di questo JSON
 ```

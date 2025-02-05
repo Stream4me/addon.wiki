@@ -1,5 +1,5 @@
 # Canale di esempio
-E' un finto canale, presente nella cartella channels, con l'unico scopo di essere da base di partenza per tutti quelli che vogliono creare un canale per kod.<br>
+E' un finto canale, presente nella cartella channels, con l'unico scopo di essere da base di partenza per tutti quelli che vogliono creare un canale per S4Me.<br>
 Link: [json](https://github.com/stream4me/addon/blob/master/channels/0example.json.txt) - [py](https://github.com/stream4me/addon/blob/master/channels/0example.py.txt)
 
 Tutti i canali sono costituiti da 2 file, un file .json che indica tutte le carattestiche (nome, tipologia di contenuti ecc..) un file .py contente il codice vero e proprio
