@@ -1,5 +1,5 @@
 Link utili:
-* [Sito web](https://kodiondemand.github.io/)
+* [Sito web](https://stream4me.github.io/)
 * [Canale telegram](https://t.me/KoDcanale)
-* [Linee guida per contribuire](https://github.com/kodiondemand/addon/blob/master/CONTRIBUTING.md)
-* [Guida alle funzioni di KoD](https://github.com/kodiondemand/addon/wiki/Guida-alle-funzioni-di-Kod)
+* [Linee guida per contribuire](https://github.com/stream4me/addon/blob/master/CONTRIBUTING.md)
+* [Guida alle funzioni di S4Me](https://github.com/stream4me/addon/wiki/Guida-alle-funzioni-di-Kod)

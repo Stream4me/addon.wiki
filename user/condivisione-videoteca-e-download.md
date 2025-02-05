@@ -12,7 +12,7 @@ Facoltativo, se si parte da 0 o si vuole deliberatamente perdere le serie salvat
 2) Apri kodi e vai in impostazioni -> Elemento -> Libreria -> Gestisci sorgente -> Video -> Aggiungi video
  e aggiungi separatamente le 2 cartelle (CINE e SERIES) che hai copiato (esplora -> convidivione SMB e dovresti trovarla)<br>
  Quando ti chiede che tipo di contenuto contengono scegli Film per CINE e Serie tv per SERIES (date si quando vi chiede se aggiornare le info)
-3) Apri KoD e recati in Impostazioni -> Preferenze -> Videoteca -> Percorso videoteca e seleziona il percorso di rete<br>
+3) Apri S4Me e recati in Impostazioni -> Preferenze -> Videoteca -> Percorso videoteca e seleziona il percorso di rete<br>
 Nota: se arrivati alla cartella .kodi non vi fa tornare indietro ancora, premete in pulsante BACK sulla tastiera (o il tasto indietro se siete su cellulare)
-4) Sempre nelle impostazioni di KoD stavolta vai in download e imposta come percorso TUACONDIVISIONE/downloads e come percorso lista download TUACONDIVISIONE/downloads/list
+4) Sempre nelle impostazioni di S4Me stavolta vai in download e imposta come percorso TUACONDIVISIONE/downloads e come percorso lista download TUACONDIVISIONE/downloads/list
 5) aspetta che kodi finisca di recuperare le info dei contenuti e poi riavvia

@@ -42,6 +42,6 @@ Funzione per scrivere facilmente titoli con formattazioni "standard", in modo ch
 
 <b>Regole</b> <br> -Se contiene 'submenu', sarà formattato come tale
 <br>-Se contiene color 'esadecimale' apparirà del colore specificato,
-senza colore di default sarà quello di KoD (0xFF65B3DA) <br>
+senza colore di default sarà quello di S4Me (0xFF65B3DA) <br>
 -Se contiene
 bold o italic sarà in grassetto o italico

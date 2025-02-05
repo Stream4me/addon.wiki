@@ -7,7 +7,7 @@ Li riattivi alla fine del test!
 
 ### Istruzioni
 
-1) Vai su [Projects -> Scrittura Canali](https://github.com/kodiondemand/addon/projects/2)
+1) Vai su [Projects -> Scrittura Canali](https://github.com/stream4me/addon/projects/2)
 2) Controlla la colonna "Canali da Testare" e scegline uno, libero.
  I canali sono suddivisi:
    -  in schede
@@ -18,7 +18,7 @@ A sinistra del nome ci sono delle icone che indicano:
 *           icona verde con spunta interna: qualcuno sta testando il canale
 *           icona rossa con ! interno: test del canale ultimato
 
-3) Vai in [Issues -> New issue](https://github.com/kodiondemand/addon/issues/new/choose) e scegli il template "Test canale"
+3) Vai in [Issues -> New issue](https://github.com/stream4me/addon/issues/new/choose) e scegli il template "Test canale"
 4) Scrivi come titolo dell'issue, il nome del canale, da te scelto, per intero: nome.py
 5) Clicca in fondo il **bottone VERDE "Submit new issue"**
 6) Leggi **attentamente** le istruzioni e inizia a compilare il test!

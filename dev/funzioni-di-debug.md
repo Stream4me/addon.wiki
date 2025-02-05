@@ -7,7 +7,7 @@ Utilissimo per fare debugging.
 
 ## regexDbg
 Apre una finestra di [Regex 101](https://regex101.com) con la regex e il
-contenuto della pagina già inseriti (passati come parametro).<br> Usato anche dal [decoratore scrape](https://github.com/kodiondemand/addon/wiki/decoratori#scrape) quando si setta debug=True.
+contenuto della pagina già inseriti (passati come parametro).<br> Usato anche dal [decoratore scrape](https://github.com/stream4me/addon/wiki/decoratori#scrape) quando si setta debug=True.
 A volte potrebbe essere utile, per casi particolari, richiamarlo a mano
 
 | Parametro  | Descrizione |

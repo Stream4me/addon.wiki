@@ -28,7 +28,7 @@ Sezioni dell'addon che non sono ne canali ne server (ad esempio la sezione aiuto
 Test automatici delle funzionalità e degli scraper dell'addon.
 
 ## tools/
-Script e file che non fanno parte dell'addon in se ma vengono usati esternamente (ad esempio, updateDomains.py viene usato nelle [actions di github](https://github.com/kodiondemand/addon/actions)).
+Script e file che non fanno parte dell'addon in se ma vengono usati esternamente (ad esempio, updateDomains.py viene usato nelle [actions di github](https://github.com/stream4me/addon/actions)).
 
 ## addon.xml
 https://kodi.wiki/view/Add-on_structure#addon.xml

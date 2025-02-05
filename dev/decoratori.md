@@ -2,7 +2,7 @@
 * [menu](#menu)
 * [scrape](#scrape)
 
-Per degli esempi vedere gli altri canali (la maggior parte li usano), o anche il [canale di esempio](https://github.com/kodiondemand/addon/wiki/canale-di-esempio) <br>
+Per degli esempi vedere gli altri canali (la maggior parte li usano), o anche il [canale di esempio](https://github.com/stream4me/addon/wiki/canale-di-esempio) <br>
 
 NB: i decoratori si usano in questo modo
 ```python
@@ -164,13 +164,13 @@ def search(item, texto):
 typeActionDict={'findvideos': ['movies'], 'episodios': ['tvshows']}
 ```
 * typeContentDict
->Simile a typeActionDict, ma per il contentType (film, serie ecc..), se film e serie sono insieme indichiamo a KoD quale valore significa film e quale serietv.<br>
+>Simile a typeActionDict, ma per il contentType (film, serie ecc..), se film e serie sono insieme indichiamo a S4Me quale valore significa film e quale serietv.<br>
 >(support si comporta in maniera diversa a seconda del tipo di contenuto)
 ```python
 typeContentDict={'film': ['movies'], 'serie': ['tvshows']}
 ```
 * pagination
->Se settato divide il risultato in più pagine, facendo in modo che KoD debba caricare solo una parte dei reali risultati.<br>
+>Se settato divide il risultato in più pagine, facendo in modo che S4Me debba caricare solo una parte dei reali risultati.<br>
 >Utile se la pagina web mostra tantissimi risultati e il conseguente scraping diventa lento (es: Ultimi 100 film aggiunti)
 ```python
 pagination = 30  # 30 risultati per pagina

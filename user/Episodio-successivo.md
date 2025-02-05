@@ -1,4 +1,4 @@
-Questa voce (KoD > Impostazioni > Videoteca -> vai all'episodio successivo) serve a far partire l'episodio successivo non appena si termina la visione.
+Questa voce (S4Me > Impostazioni > Videoteca -> vai all'episodio successivo) serve a far partire l'episodio successivo non appena si termina la visione.
 
 ![Episodio successivo](../img/nextep.png)
 _Schermata Episodio successivo_

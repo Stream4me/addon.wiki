@@ -5,7 +5,7 @@ _Potrebbe, per svariati motivi, non rilevare tutti i risultati effettivamente pr
 * **CERCA ATTORI/ATTRICI**: come da titolo
 * **RICERCHE SALVATE**: mostra le ultime 10 ricerche effettuate e permette di rifarle con un click
 * **ALTRE OPZIONI/RICERCA ALTERNATIVA**: permette di navigare i database di TMDB/IMDB/Trakt.tv/MyAnimeList
-* **CANALI inclusi nella ricerca**: puoi scegliere in quali canali cercare (equivale ad andare in impostazioni di KoD > ricerca > canali da includere)
+* **CANALI inclusi nella ricerca**: puoi scegliere in quali canali cercare (equivale ad andare in impostazioni di S4Me > ricerca > canali da includere)
 
 ![Canali inclusi nella ricerca](https://telegra.ph/file/d944c59fa6dadb5fdce78.jpg)
 
