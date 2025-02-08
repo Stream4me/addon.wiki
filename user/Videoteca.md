@@ -18,13 +18,13 @@ _Menu contestuale (su pc/Mac tasto dx del mouse, su android/iOS tenendo  premuto
 _Aggiungi in libreria sezione film/serie tv_
 
 ## File salvati
-Aggiungendo un contenuto, nella cartella che avete scelto (di default .kodi/userdata/addon_data/plugin.video.kod/videolibrary/) vengono aggiunti 3 file:
+Aggiungendo un contenuto, nella cartella che avete scelto (di default .kodi/userdata/addon_data/plugin.video.s4me/videolibrary/) vengono aggiunti 3 file:
 
 * TITOLOfilmSerie[<canale>].json: racchiude tutte le informazioni del film o serie TV: attori ruolo, link a locandina e fanart, e link al canale da dove è stato trovato.
 * TITOLOfilmSerie[<imdb_id>].nfo: sono delle informazioni aggiuntive tra cui: tempo di visione e se il contenuto è stato visto oppure no (per approfondimenti [**Wiki Kodi**](https://kodi.wiki/view/NFO_files))
 * TITOLOfilmSerie.strm: contiene il link allo streaming comprensibile a Kodi.
 
-La cartella può essere modificata dalle impostazioni e si può scegliere sia un percorso locale che in rete:
+La cartella può essere modificata dalle impostazioni e si può scegliere sia un percorso locale che in rete:find -type f -not -path "./.git/*" -exec sed -i "s/kodiondemand\/media/Stream4me\/media/g" {} \;
 * Locale: [Cliccando sul tasto back per android o con il tasto backspace per Windows (Clicca per visualizzare il video)](https://t.me/c/1418256809/82001)
 * In rete: è possibile usare una cartella di rete (ad esempio un NAS) usando il comando **CONDIVISIONE DI WINDOWS (SMB)** per condividere la videoteca su più dispositivi.
 
