@@ -1,6 +1,6 @@
 Questa voce (S4Me > Impostazioni > Videoteca -> vai all'episodio successivo) serve a far partire l'episodio successivo non appena si termina la visione.
 
-![Episodio successivo](../img/nextep.png)
+![Episodio successivo](../img/ep-successivo_schermata.png)
 _Schermata Episodio successivo_
 
 Si può scegliere tra vari tipi di visualizzazione:

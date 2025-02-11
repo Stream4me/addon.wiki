@@ -10,14 +10,14 @@ In questa schermata delle impostazioni possiamo trovare quattro impostazioni che
 
 * **AUTOPLAY**: serve ad abilitare l'autoplay (S4Me > Impostazioni > Riproduzione > Abilita l'autoplay in tutti i canali supportati). Nel momento in cui si clicca su un risultato della ricerca, S4Me avvierà il server più veloce
 
-![AUTOPLAY](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/autoplay.jpg)
+![AUTOPLAY](../img/riproduzione_autoplay.png)
 _Schermata Autoplay_
 
    >  - **Nascondi la selezione del server**: nasconde la lista dei server nel momento in cui esci dalla riproduzione del filmato.
 
 * **CONTROLLA SE I LINK ESISTONO**: permette di controllare che i risultati della ricerca siano funzionanti (non sempre sono perfetti i risultati).
 
-![Link esistenti](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/controlla%20links.jpg)
+![Link esistenti](../img/riproduzione_contrrolla-link-esistono.png)
 _Schermata Controlla se i link esistono_
 
    >  - **Numero di link da controllare**: qui si sceglie quanti link controllare.
