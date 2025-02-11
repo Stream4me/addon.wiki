@@ -32,4 +32,4 @@ La cartella può essere modificata dalle impostazioni e si può scegliere sia un
 
 Sempre nelle impostazioni è disponibile un comando per esportarla/importarla sottoforma di archivio Zip
 
-![Esporta Videoteca](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/esporta.jpg)
+![Esporta Videoteca](../img/esporta_videoteca.png)
