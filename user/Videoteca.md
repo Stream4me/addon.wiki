@@ -11,10 +11,12 @@ Puoi modificare quando e se cercare nuovi episodi da impostazioni -> videoteca -
 
 Esiste un apposito pulsante nel menu contestuale e nella lista dei server (per i film) e in quella delle puntate (per le serie/anime)
 
-![Menu contestuale](../img/videoteca-menu-contestuale.png)](https://raw.githubusercontent.com/wiki/Stream4me/addon/img/videoteca-menu-contestuale.png)
+<img width="1280" height="667" alt="image" src="https://github.com/user-attachments/assets/8a37564a-9955-4df4-bc85-1004e5f733f7" />
+
 _Menu contestuale (su pc/Mac tasto dx del mouse, su android/iOS tenendo  premuto a lungo sulla voce selezionata e su tvbox con il tasto ok del telecomando)_
 
-![Film](../img/videoteca-interno.png)](https://raw.githubusercontent.com/wiki/Stream4me/addon/img/videoteca-interno.png)
+<img width="1280" height="667" alt="image" src="https://github.com/user-attachments/assets/a5fb7da3-f605-4ae8-990a-34ff2daf21f8" />
+
 _Aggiungi in libreria sezione film/serie tv_
 
 ## File salvati
