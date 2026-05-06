@@ -1,51 +1,68 @@
-E' possibile salvare dei link di qualsiasi menu che trovate, attraverso la voce "Salva link" nel menu contestuale
+È possibile salvare i link di qualsiasi menu attraverso la voce **"Salva link"** presente nel menu contestuale.
 
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/salva1.jpg)
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/cartella%20salva1.jpg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/salva1.jpg" width="800" alt="Menu contestuale salva link" />
+  <br>
+  <img src="https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/cartella%20salva1.jpg" width="800" alt="Scelta cartella" />
+</p>
 
-Questi appariranno nella sezione "i miei link":
+I link salvati appariranno nella sezione **"I miei link"**:
 
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/salva%20link.jpg) <br>
-_Come si presenta_
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/salva%20link.jpg" width="800" alt="Sezione i miei link" />
+  <br>
+  <em>Visualizzazione dei link salvati</em>
+</p>
 
-**Crea nuova cartella...** se ti serve una cartella con nome differente<br>
-**Gestisci le liste dei link** per vedere le impostazioni dei link
-<br>
-<br>
-<br>
-Nelle opzioni si possono vedere 2 voci:
+* **Crea nuova cartella...**: per organizzare i link in cartelle personalizzate.
+* **Gestisci le liste dei link**: per accedere alle impostazioni avanzate delle liste.
 
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/liste.jpg)
+---
 
-Qui possiamo creare nuove liste o gestire quelle esistenti.
+## Gestione Liste
+Nelle impostazioni delle liste troviamo due voci principali per l'organizzazione e la condivisione:
 
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/condividi.jpg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/liste.jpg" width="800" alt="Opzioni liste" />
+</p>
 
-Cliccando su una lista abbiamo cinque voci:
+Qui è possibile creare nuove liste o gestire quelle esistenti. Selezionando una lista specifica, avrai a disposizione cinque opzioni:
 
-- Imposta come lista attiva : decidi quale lasciare attiva (se ne abbiamo più di una)
-- Rinomina lista: rinomini la lista corrente
-- Condividi con Tinyupload: permette di creare un codice di condivisione
-- Elimina lista: cancella la lista selezionata
-- Informazioni lista : da delle informazioni sulla lista, quantità di cartelle e link
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/condividi.jpg" width="800" alt="Opzioni singola lista" />
+</p>
 
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/uload.jpg) <br>
-_Risultato della condivisione File_id_
+* **Imposta come lista attiva**: imposta la lista predefinita (se ne hai più di una).
+* **Rinomina lista**: cambia il nome della lista corrente.
+* **Condividi con Tinyupload**: genera un codice univoco per condividere la lista con altri.
+* **Elimina lista**: cancella definitivamente la lista selezionata.
+* **Informazioni lista**: mostra statistiche su cartelle e link contenuti.
 
-L'ultima voce delle opzioni delle liste è composta da altre quattro voci:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/uload.jpg" width="600" alt="Codice File_id" />
+  <br>
+  <em>Risultato della condivisione (File_id)</em>
+</p>
 
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/condivisione.jpg) <br>
-_Opzioni Crea/scarica lista / info..._
+---
 
-**Crea nuova lista**: permette di creare una nuova lista
+## Importazione e Creazione
+L'ultima voce dedicata alle opzioni permette di espandere le funzionalità di importazione:
 
-**Scarica la lista utilizzando il codice tinyupload**: permette di usare un File_Id per importare una lista
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/condivisione.jpg" width="800" alt="Opzioni creazione e download" />
+</p>
 
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/fileid.jpg)
+* **Crea nuova lista**: crea un nuovo contenitore vuoto.
+* **Scarica la lista utilizzando il codice tinyupload**: inserisci il `File_Id` ricevuto per importare una lista condivisa.
 
-**Scarica la lista da un link diretto**: permette di usare un link per importare una lista
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/fileid.jpg" width="600" alt="Inserimento File_id" />
+</p>
 
-**Informazioni sulle liste**: 
+* **Scarica la lista da un link diretto**: permette l'importazione tramite un URL diretto.
+* **Informazioni sulle liste**: visualizza un riepilogo generale dello stato delle liste.
 
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/info.jpg)
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/info.jpg" width="600" alt="Riepilogo info liste" />
+</p>
