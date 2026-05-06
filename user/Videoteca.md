@@ -11,11 +11,11 @@ Puoi modificare quando e se cercare nuovi episodi da impostazioni -> videoteca -
 
 Esiste un apposito pulsante nel menu contestuale e nella lista dei server (per i film) e in quella delle puntate (per le serie/anime)
 
-<img width="1280" height="667" alt="image" src="https://github.com/user-attachments/assets/8a37564a-9955-4df4-bc85-1004e5f733f7" />
+<img width="1280" height="667" alt="588498558-8a37564a-9955-4df4-bc85-1004e5f733f7" src="https://github.com/user-attachments/assets/712d40bc-214f-4c7a-8a98-e4905576506e" />
 
 _Menu contestuale (su pc/Mac tasto dx del mouse, su android/iOS tenendo  premuto a lungo sulla voce selezionata e su tvbox con il tasto ok del telecomando)_
 
-<img width="1280" height="667" alt="image" src="https://github.com/user-attachments/assets/a5fb7da3-f605-4ae8-990a-34ff2daf21f8" />
+<img width="1280" height="667" alt="588498695-a5fb7da3-f605-4ae8-990a-34ff2daf21f8" src="https://github.com/user-attachments/assets/602539b5-97c3-4938-8b8c-eeff80228936" />
 
 _Aggiungi in libreria sezione film/serie tv_
 
@@ -34,4 +34,4 @@ La cartella può essere modificata dalle impostazioni e si può scegliere sia un
 
 Sempre nelle impostazioni è disponibile un comando per esportarla/importarla sottoforma di archivio Zip
 
-![Esporta Videoteca](../img/esporta_videoteca.png)
+<img width="1920" height="1080" alt="esporta_videoteca" src="https://github.com/user-attachments/assets/6c9f67d1-6d64-4a8f-b117-31d6489b5d9c" />
