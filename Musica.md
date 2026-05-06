@@ -1,9 +1,13 @@
-Sono disponibili alcuni canali contenenti musica. Si possono trovare in canali -> Musica
+Sono disponibili diversi canali dedicati ai contenuti audio e musicali, raggiungibili dal menu: `Canali` > `Musica`.
 
-1. IlCorSaRoNeRo: Ricerca nel canale torrent (Avviabile tramite Elementum)
+### Canali disponibili:
 
-2. Metal Video: Sito dedicato alla musica Metal
+1. **IlCorSaRoNeRo**: permette la ricerca nel noto portale torrent (richiede l'addon **Elementum** per la riproduzione).
+2. **Metal Video**: sito specializzato in video e contenuti dedicati esclusivamente alla musica Metal.
+3. **TuneIn**: accesso al celebre servizio globale che offre migliaia di stazioni radio e podcast da tutto il mondo.
 
-3. TuneIn: Famoso sito con radio e podcast da tutto il mondo
-
-![](https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/musica.jpg) _Schermata Sezione Musica_
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MikeKOD/ingordichannel/master/KOD/musica.jpg" width="800" alt="Sezione Musica" />
+  <br>
+  <em>Interfaccia della sezione Musica</em>
+</p>
